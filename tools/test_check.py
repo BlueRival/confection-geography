@@ -3,6 +3,7 @@ import copy
 import unittest
 
 import check
+import insets
 
 GOOD = {
     'notice': ['For reference only.', 'No warranty.'],
@@ -31,6 +32,14 @@ class Check(unittest.TestCase):
         self.assertEqual(self.faults(lambda c: ring(c).reverse()), ['A: a ring runs the wrong way'])
         self.assertIn('A: a point is not on the globe', self.faults(lambda c: ring(c).__setitem__(1, [200, 0])))
         self.assertEqual(self.faults(lambda c: c['features'][0]['geometry']['coordinates'].clear()), ['A: the outline is empty'])
+
+    def test_a_box_that_is_empty_or_cuts_an_outline_is_found(self):
+        self.assertEqual(self.faults(lambda c: c.update(insets=[[-1, -1, 2, 2]])), [])
+        self.assertEqual(self.faults(lambda c: c.update(insets=[[5, 5, 6, 6]])), ['the box [5, 5, 6, 6] is empty'])
+        self.assertEqual(self.faults(lambda c: c.update(insets=[[-1, -1, 0.5, 2]])), ['the box [-1, -1, 0.5, 2] cuts an outline in two'])
+
+    def test_a_box_can_cross_the_date_line(self):
+        self.assertEqual([insets.is_in([170, 0, -170, 9], place) for place in ((175, 1), (-175, 1), (0, 1), (175, 10))], [True, True, False, False])
 
     def test_a_city_in_no_region_and_an_id_used_twice_are_found(self):
         self.assertEqual(self.faults(lambda c: c['features'][1]['properties'].update(region='B')), ['Port: its region B is not in the file'])

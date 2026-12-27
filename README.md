@@ -41,6 +41,9 @@ Every file is [GeoJSON](https://datatracker.ietf.org/doc/html/rfc7946), which mo
 | `population` | The number of people in a city, as GeoNames has it                                               |
 | `capital`    | `true` for the capital of a country                                                              |
 
+`insets` is there when parts of a country lie far from the rest, such as Alaska and Hawaii. It is a list of boxes, `[west, south, east, north]` in degrees.
+A map can draw what lies in a box apart, and the rest larger. A box whose west is greater than its east crosses the date line.
+
 `sources` at the top of a file says where its data comes from. `note` is there when the regions may be out of date.
 
 ## Which borders are shown

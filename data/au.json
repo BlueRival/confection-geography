@@ -18,6 +18,14 @@
   }
  ],
  "note": "These may not be the present regions: the source has 13, and GeoNames lists 8 at the first level.",
+ "insets": [
+  [
+   158.5,
+   -55,
+   159.5,
+   -54
+  ]
+ ],
  "features": [
 {"type":"Feature","properties":{"type":"region","id":"ATC+00?","name":"Ashmore and Cartier Islands"},"geometry":{"type":"MultiPolygon","coordinates":[[[[123.57504,-12.42661],[123.57561,-12.43678],[123.59775,-12.43857],[123.59702,-12.42832],[123.57504,-12.42661]]]]}},
 {"type":"Feature","properties":{"type":"region","id":"AU-ACT","iso":"AU-ACT","name":"Australian Capital Territory","kind":"Territory"},"geometry":{"type":"MultiPolygon","coordinates":[[[[148.769,-35.506],[148.796,-35.713],[148.848,-35.75],[148.883,-35.728],[148.923,-35.868],[149.042,-35.92],[149.105,-35.84],[149.086,-35.61],[149.15,-35.518],[149.143,-35.435],[149.195,-35.375],[149.36,-35.359],[149.404,-35.328],[149.258,-35.269],[149.185,-35.174],[149.103,-35.146],[148.818,-35.32],[148.769,-35.506]]]]}},

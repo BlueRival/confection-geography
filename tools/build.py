@@ -10,6 +10,7 @@ from pathlib import Path
 
 import geometry as g
 import shapefile
+from insets import INSETS
 
 ROOT = Path(__file__).resolve().parent.parent
 FILES = ROOT / 'sources' / 'files'
@@ -247,8 +248,9 @@ def city_feature(city: dict, **more) -> dict:
     return feature(point, type='city', id=city['id'], name=city['name'], population=city['population'], capital=city['capital'], **more)
 
 
-def write(name: str, title: str, sources: list[dict], features: list[dict], note: str | None = None) -> None:
-    head = {'type': 'FeatureCollection', 'name': title, 'notice': NOTICE, 'sources': sources, **({'note': note} if note else {})}
+def write(name: str, title: str, sources: list[dict], features: list[dict], note: str | None = None, insets: list | None = None) -> None:
+    head = {'type': 'FeatureCollection', 'name': title, 'notice': NOTICE, 'sources': sources, **({'note': note} if note else {}),
+            **({'insets': insets} if insets else {})}
     lines = ',\n'.join(json.dumps(one, ensure_ascii=False, separators=(',', ':')) for one in features)
     text = json.dumps(head, ensure_ascii=False, indent=1)[:-2] + ',\n "features": [\n' + lines + '\n]}\n'
     (DATA / name).write_text(text, 'utf8')
@@ -265,7 +267,7 @@ def country_file(code: str, name: str, regions: list[dict], source: dict, note: 
         for r in sorted(regions, key=lambda region: region['name'])
     ]
     chosen = [city_feature(city, region=city['region']) for city in chosen_cities(places, regions)]
-    write(f'{code.lower()}.json', name, [source, GEONAMES], drawn + chosen, note)
+    write(f'{code.lower()}.json', name, [source, GEONAMES], drawn + chosen, note, INSETS.get(code))
 
 
 def counties() -> None:
@@ -276,7 +278,7 @@ def counties() -> None:
         for p, borders in found
         if p['STUSPS'] not in TERRITORIES
     ]
-    write('us-counties.json', 'Counties of the United States', [CENSUS], drawn)
+    write('us-counties.json', 'Counties of the United States', [CENSUS], drawn, insets=INSETS['US'])
 
 
 def main() -> None:

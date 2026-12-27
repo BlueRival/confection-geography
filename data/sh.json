@@ -1,0 +1,30 @@
+{
+ "type": "FeatureCollection",
+ "name": "Saint Helena",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"SH-AC","iso":"SH-AC","name":"Ascension"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-14.418,-7.939],[-14.391,-7.98],[-14.295,-7.945],[-14.377,-7.878],[-14.418,-7.939]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SH-HL","iso":"SH-HL","name":"Saint Helena"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-5.79,-15.995],[-5.764,-16.016],[-5.674,-15.988],[-5.65,-15.949],[-5.667,-15.902],[-5.755,-15.93],[-5.79,-15.995]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SH-TA","iso":"SH-TA","name":"Tristan da Cunha"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-10.039,-40.339],[-9.925,-40.398],[-9.895,-40.386],[-9.95,-40.304],[-10.022,-40.307],[-10.039,-40.339]]],[[[-12.335,-37.104],[-12.264,-37.149],[-12.191,-37.091],[-12.292,-37.056],[-12.335,-37.104]]]]}},
+{"type":"Feature","properties":{"type":"city","id":2411397,"name":"Georgetown","population":5012,"region":"SH-AC"},"geometry":{"type":"Point","coordinates":[-14.4119,-7.9286]}},
+{"type":"Feature","properties":{"type":"city","id":3370726,"name":"Edinburgh of the Seven Seas","population":2860,"region":"SH-TA"},"geometry":{"type":"Point","coordinates":[-12.3116,-37.0676]}},
+{"type":"Feature","properties":{"type":"city","id":3370936,"name":"Half Tree Hollow","population":1034,"region":"SH-HL"},"geometry":{"type":"Point","coordinates":[-5.72,-15.9372]}},
+{"type":"Feature","properties":{"type":"city","id":12718715,"name":"St. Paul's","population":928,"region":"SH-HL"},"geometry":{"type":"Point","coordinates":[-5.7247,-15.9445]}},
+{"type":"Feature","properties":{"type":"city","id":3370867,"name":"Longwood","population":765,"region":"SH-HL"},"geometry":{"type":"Point","coordinates":[-5.6857,-15.9492]}},
+{"type":"Feature","properties":{"type":"city","id":3370903,"name":"Jamestown","population":637,"capital":true,"region":"SH-HL"},"geometry":{"type":"Point","coordinates":[-5.7182,-15.9249]}}
+]}

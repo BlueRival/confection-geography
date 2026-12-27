@@ -1,0 +1,23 @@
+{
+ "type": "FeatureCollection",
+ "name": "Cocos Islands",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"IOA-1928","name":"Cocos","local":"Cocos (Keeling) Islands","kind":"Province"},"geometry":{"type":"MultiPolygon","coordinates":[[[[96.821544,-12.12656],[96.823416,-12.150974],[96.830577,-12.179946],[96.845225,-12.197686],[96.869395,-12.187921],[96.863129,-12.181736],[96.847667,-12.187188],[96.836192,-12.182061],[96.831309,-12.171482],[96.835216,-12.160577],[96.829845,-12.144464],[96.82838,-12.136326],[96.82838,-12.12656],[96.821544,-12.12656]]],[[[96.88852,-12.187433],[96.889659,-12.192804],[96.892345,-12.195896],[96.902192,-12.199965],[96.91391,-12.194513],[96.920177,-12.184991],[96.921072,-12.173517],[96.916189,-12.161798],[96.914561,-12.173517],[96.909028,-12.182061],[96.900076,-12.186782],[96.88852,-12.187433]]]]}},
+{"type":"Feature","properties":{"type":"city","id":7304591,"name":"West Island","population":120,"capital":true,"region":"IOA-1928"},"geometry":{"type":"Point","coordinates":[96.8225,-12.1568]}}
+]}

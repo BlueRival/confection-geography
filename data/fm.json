@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "name": "Federated States of Micronesia",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"FM-TRK","iso":"FM-TRK","name":"Chuuk State","local":"Chuuk"},"geometry":{"type":"MultiPolygon","coordinates":[[[[151.568,7.343],[151.634,7.328],[151.65,7.369],[151.622,7.392],[151.589,7.384],[151.623,7.366],[151.568,7.343]]],[[[151.856,7.437],[151.872,7.427],[151.918,7.459],[151.863,7.466],[151.856,7.437]]],[[[149.665,8.588],[149.669,8.575],[149.687,8.616],[149.665,8.588]]],[[[151.853,7.354],[151.857,7.317],[151.855,7.37],[151.853,7.354]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"FM-KSA","iso":"FM-KSA","name":"Kosrae"},"geometry":{"type":"MultiPolygon","coordinates":[[[[162.912,5.304],[162.916,5.287],[163.006,5.27],[163.047,5.324],[163.011,5.38],[162.912,5.304]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"FM-PNI","iso":"FM-PNI","name":"Pohnpei State","local":"Pohnpei"},"geometry":{"type":"MultiPolygon","coordinates":[[[[158.126,6.907],[158.16,6.89],[158.16,6.828],[158.194,6.793],[158.305,6.799],[158.318,6.825],[158.304,6.866],[158.339,6.869],[158.325,6.931],[158.296,6.928],[158.303,6.943],[158.277,6.965],[158.181,6.979],[158.178,6.956],[158.132,6.941],[158.126,6.907]]],[[[154.238,8.143],[154.296,8.106],[154.313,8.138],[154.291,8.185],[154.25,8.173],[154.238,8.143]]],[[[154.771,3.781],[154.774,3.766],[154.792,3.777],[154.789,3.792],[154.771,3.781]]],[[[154.877,3.768],[154.879,3.752],[154.892,3.779],[154.877,3.768]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"FM-YAP","iso":"FM-YAP","name":"Yap State","local":"Yap"},"geometry":{"type":"MultiPolygon","coordinates":[[[[138.064,9.436],[138.068,9.412],[138.144,9.521],[138.178,9.5],[138.202,9.521],[138.219,9.549],[138.184,9.544],[138.194,9.589],[138.164,9.576],[138.15,9.541],[138.141,9.574],[138.126,9.566],[138.064,9.436]]]]}},
+{"type":"Feature","properties":{"type":"city","id":2081114,"name":"Weno","population":13856,"region":"FM-TRK"},"geometry":{"type":"Point","coordinates":[151.8414,7.4465]}},
+{"type":"Feature","properties":{"type":"city","id":2081342,"name":"Tofol","population":9686,"region":"FM-KSA"},"geometry":{"type":"Point","coordinates":[163.0078,5.3248]}},
+{"type":"Feature","properties":{"type":"city","id":7648112,"name":"Colonia","population":7371,"region":"FM-YAP"},"geometry":{"type":"Point","coordinates":[138.1217,9.5164]}},
+{"type":"Feature","properties":{"type":"city","id":2081986,"name":"Palikir","population":6942,"capital":true,"region":"FM-PNI"},"geometry":{"type":"Point","coordinates":[158.1611,6.9248]}},
+{"type":"Feature","properties":{"type":"city","id":4043034,"name":"Kolonia","population":6074,"region":"FM-PNI"},"geometry":{"type":"Point","coordinates":[158.2062,6.964]}},
+{"type":"Feature","properties":{"type":"city","id":2082038,"name":"Kolonia Town","population":5681,"region":"FM-PNI"},"geometry":{"type":"Point","coordinates":[158.206,6.964]}},
+{"type":"Feature","properties":{"type":"city","id":7648249,"name":"Lelu","population":1509,"region":"FM-KSA"},"geometry":{"type":"Point","coordinates":[163.0225,5.3336]}},
+{"type":"Feature","properties":{"type":"city","id":7648440,"name":"Malem","population":1039,"region":"FM-KSA"},"geometry":{"type":"Point","coordinates":[163.0261,5.286]}},
+{"type":"Feature","properties":{"type":"city","id":7645215,"name":"Nema","population":995,"region":"FM-TRK"},"geometry":{"type":"Point","coordinates":[152.5738,6.9892]}},
+{"type":"Feature","properties":{"type":"city","id":7645370,"name":"Lukunor Village","population":927,"region":"FM-PNI"},"geometry":{"type":"Point","coordinates":[153.821,5.507]}},
+{"type":"Feature","properties":{"type":"city","id":7628249,"name":"Pulap Village","population":905,"region":"FM-TRK"},"geometry":{"type":"Point","coordinates":[149.4279,7.6367]}},
+{"type":"Feature","properties":{"type":"city","id":7645379,"name":"Kuttu Village","population":873,"region":"FM-PNI"},"geometry":{"type":"Point","coordinates":[153.4597,5.4567]}},
+{"type":"Feature","properties":{"type":"city","id":7648441,"name":"Utwe","population":781,"region":"FM-KSA"},"geometry":{"type":"Point","coordinates":[162.9766,5.2749]}},
+{"type":"Feature","properties":{"type":"city","id":7644932,"name":"Nomwin Village","population":711,"region":"FM-TRK"},"geometry":{"type":"Point","coordinates":[151.7463,8.4327]}},
+{"type":"Feature","properties":{"type":"city","id":7628272,"name":"Onoun","population":633,"region":"FM-TRK"},"geometry":{"type":"Point","coordinates":[149.6833,8.579]}},
+{"type":"Feature","properties":{"type":"city","id":7645769,"name":"Fais","population":215,"region":"FM-YAP"},"geometry":{"type":"Point","coordinates":[140.52,9.766]}},
+{"type":"Feature","properties":{"type":"city","id":13697223,"name":"Eauripik Village","population":92,"region":"FM-YAP"},"geometry":{"type":"Point","coordinates":[143.0776,6.6836]}},
+{"type":"Feature","properties":{"type":"city","id":4036933,"name":"Rumung","region":"FM-YAP"},"geometry":{"type":"Point","coordinates":[138.154,9.622]}},
+{"type":"Feature","properties":{"type":"city","id":7627186,"name":"Pingelap","region":"FM-KSA"},"geometry":{"type":"Point","coordinates":[160.7033,6.2059]}},
+{"type":"Feature","properties":{"type":"city","id":7645763,"name":"Eauripik","region":"FM-YAP"},"geometry":{"type":"Point","coordinates":[143.0375,6.687]}}
+]}

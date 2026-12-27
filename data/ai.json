@@ -1,0 +1,50 @@
+{
+ "type": "FeatureCollection",
+ "name": "Anguilla",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"AIA+99?","name":"Anguilla, other parts"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.26263,18.28203],[-63.26147,18.27625],[-63.25203,18.27297],[-63.23604,18.28299],[-63.24561,18.28321],[-63.25357,18.28685],[-63.26263,18.28203]]],[[[-63.19221,18.26882],[-63.18971,18.26747],[-63.18701,18.26535],[-63.18354,18.26516],[-63.17949,18.26651],[-63.1845,18.26805],[-63.19009,18.2692],[-63.19221,18.26882]]],[[[-63.42882,18.60126],[-63.42797,18.59284],[-63.42357,18.60004],[-63.42882,18.60126]]],[[[-63.17429,18.26458],[-63.1741,18.26207],[-63.1714,18.2615],[-63.16832,18.26188],[-63.16909,18.26535],[-63.17121,18.26554],[-63.17236,18.26458],[-63.17429,18.26458]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5114","name":"Blowing Point","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.11384,18.18985],[-63.10912,18.18504],[-63.10237,18.18041],[-63.09952,18.17617],[-63.06139,18.19885],[-63.06133,18.21249],[-63.06545,18.20582],[-63.07212,18.20276],[-63.07263,18.21213],[-63.08122,18.20681],[-63.08759,18.20163],[-63.10193,18.20123],[-63.10272,18.19685],[-63.11387,18.19685],[-63.11384,18.18985]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5115","name":"East End","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.0135,18.27197],[-63.01352,18.26096],[-63.00317,18.26096],[-62.9952,18.25619],[-62.9964,18.2522],[-63.00197,18.24384],[-62.99441,18.24384],[-62.9948,18.23453],[-62.99291,18.23688],[-62.97289,18.26927],[-62.97265,18.27586],[-62.984,18.27643],[-62.99452,18.2749],[-62.99998,18.26734],[-63.00755,18.26734],[-63.0074,18.27302],[-63.0135,18.27197]]],[[[-62.96001,18.27768],[-62.9567,18.27436],[-62.94736,18.28039],[-62.94496,18.2837],[-62.93201,18.28731],[-62.92568,18.28972],[-62.93381,18.29454],[-62.94767,18.29725],[-62.95068,18.29213],[-62.9582,18.28942],[-62.9561,18.2825],[-62.96001,18.27768]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5116","name":"George Hill","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.07263,18.21213],[-63.07212,18.20276],[-63.06545,18.20582],[-63.06133,18.21249],[-63.06131,18.21915],[-63.07263,18.21213]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5117","name":"Island Harbour","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.0074,18.27302],[-63.00755,18.26734],[-62.99998,18.26734],[-62.99452,18.2749],[-63.0074,18.27302]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5118","name":"North Hill","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.0779,18.22597],[-63.07552,18.22051],[-63.07583,18.21627],[-63.06927,18.21955],[-63.06131,18.21915],[-63.04697,18.22672],[-63.07272,18.23135],[-63.0779,18.22597]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5119","name":"North Side","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.06117,18.24578],[-63.04811,18.23544],[-63.03901,18.2526],[-63.02587,18.253],[-63.02228,18.26256],[-63.02293,18.27035],[-63.0382,18.26773],[-63.05508,18.25434],[-63.06117,18.24578]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5120","name":"Sandy Ground","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.09724,18.21247],[-63.07883,18.21477],[-63.07583,18.21627],[-63.07552,18.22051],[-63.0779,18.22597],[-63.08585,18.21772],[-63.09724,18.21247]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5121","name":"Sandy Hill Bay","local":"Sandy Hill","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.03043,18.21503],[-63.01154,18.22045],[-63.00056,18.22736],[-62.9948,18.23453],[-62.99441,18.24384],[-63.00197,18.24384],[-62.9964,18.2522],[-62.9952,18.25619],[-63.01113,18.25021],[-63.02308,18.25101],[-63.0293,18.23516],[-63.03423,18.22791],[-63.03144,18.22473],[-63.03043,18.21503]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5122","name":"South Hill","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.12279,18.20808],[-63.1226,18.18358],[-63.11384,18.18985],[-63.11387,18.19685],[-63.10272,18.19685],[-63.10193,18.20123],[-63.08759,18.20163],[-63.08122,18.20681],[-63.07263,18.21213],[-63.06131,18.21915],[-63.06927,18.21955],[-63.07583,18.21627],[-63.07883,18.21477],[-63.09724,18.21247],[-63.12279,18.20808]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5123","name":"Stoney Ground","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.02293,18.27035],[-63.02228,18.26256],[-63.02587,18.253],[-63.03901,18.2526],[-63.04811,18.23544],[-63.04411,18.23227],[-63.04275,18.23489],[-63.0293,18.23516],[-63.02308,18.25101],[-63.01113,18.25021],[-62.9952,18.25619],[-63.00317,18.26096],[-63.01352,18.26096],[-63.0135,18.27197],[-63.02293,18.27035]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5124","name":"The Farrington","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.06139,18.19885],[-63.03767,18.21296],[-63.03043,18.21503],[-63.03144,18.22473],[-63.03423,18.22791],[-63.04697,18.22672],[-63.06131,18.21915],[-63.06133,18.21249],[-63.06139,18.19885]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5125","name":"The Quarter","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.04697,18.22672],[-63.03423,18.22791],[-63.0293,18.23516],[-63.04275,18.23489],[-63.04411,18.23227],[-63.04697,18.22672]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5126","name":"The Valley","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.07272,18.23135],[-63.04697,18.22672],[-63.04411,18.23227],[-63.04811,18.23544],[-63.06117,18.24578],[-63.06778,18.23648],[-63.07272,18.23135]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AIA-5127","name":"West End","kind":"District"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.12279,18.20808],[-63.13435,18.20409],[-63.14208,18.19815],[-63.16784,18.16934],[-63.1505,18.16909],[-63.13683,18.17341],[-63.1226,18.18358],[-63.12279,18.20808]]]]}},
+{"type":"Feature","properties":{"type":"city","id":3573374,"name":"The Valley","population":2035,"capital":true,"region":"AIA-5124"},"geometry":{"type":"Point","coordinates":[-63.0578,18.217]}},
+{"type":"Feature","properties":{"type":"city","id":3573496,"name":"Blowing Point Village","population":942,"region":"AIA-5114"},"geometry":{"type":"Point","coordinates":[-63.0938,18.1765]}},
+{"type":"Feature","properties":{"type":"city","id":3573473,"name":"East End Village","population":671,"region":"AIA-5121"},"geometry":{"type":"Point","coordinates":[-63.0,18.2333]}},
+{"type":"Feature","properties":{"type":"city","id":11205445,"name":"Sandy Hill","population":636,"region":"AIA-5121"},"geometry":{"type":"Point","coordinates":[-63.0133,18.221]}},
+{"type":"Feature","properties":{"type":"city","id":3573407,"name":"Sandy Ground Village","population":274,"region":"AIA-5114"},"geometry":{"type":"Point","coordinates":[-63.09,18.2012]}},
+{"type":"Feature","properties":{"type":"city","id":3573364,"name":"West End Village","region":"AIA-5127"},"geometry":{"type":"Point","coordinates":[-63.1494,18.1719]}},
+{"type":"Feature","properties":{"type":"city","id":3573375,"name":"The Quarter","region":"AIA-5124"},"geometry":{"type":"Point","coordinates":[-63.0418,18.208]}},
+{"type":"Feature","properties":{"type":"city","id":3573378,"name":"Farrington","region":"AIA-5124"},"geometry":{"type":"Point","coordinates":[-63.0224,18.215]}},
+{"type":"Feature","properties":{"type":"city","id":3573380,"name":"Stoney Ground","region":"AIA-5124"},"geometry":{"type":"Point","coordinates":[-63.0461,18.2203]}},
+{"type":"Feature","properties":{"type":"city","id":3573385,"name":"South Hill Village","region":"AIA-5114"},"geometry":{"type":"Point","coordinates":[-63.0878,18.192]}},
+{"type":"Feature","properties":{"type":"city","id":3573418,"name":"North Side","region":"AIA-5125"},"geometry":{"type":"Point","coordinates":[-63.044,18.2292]}},
+{"type":"Feature","properties":{"type":"city","id":3573420,"name":"North Hill Village","region":"AIA-5114"},"geometry":{"type":"Point","coordinates":[-63.0785,18.2054]}},
+{"type":"Feature","properties":{"type":"city","id":3573456,"name":"Island Harbour","region":"AIA-5123"},"geometry":{"type":"Point","coordinates":[-63.0102,18.256]}},
+{"type":"Feature","properties":{"type":"city","id":3573466,"name":"George Hill","region":"AIA-5114"},"geometry":{"type":"Point","coordinates":[-63.0665,18.1994]}}
+]}

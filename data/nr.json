@@ -1,0 +1,50 @@
+{
+ "type": "FeatureCollection",
+ "name": "Nauru",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"NR-01","iso":"NR-01","name":"Aiwo"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.906993,-0.524835],[166.911993,-0.536965],[166.917918,-0.535083],[166.916163,-0.529114],[166.916865,-0.524198],[166.906993,-0.524835]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-02","iso":"NR-02","name":"Anabar"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.938813,-0.490411],[166.938987,-0.504183],[166.955577,-0.497979],[166.938813,-0.490411]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-03","iso":"NR-03","name":"Anetan"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.931197,-0.49334],[166.938987,-0.504183],[166.938813,-0.490411],[166.931197,-0.49334]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-04","iso":"NR-04","name":"Anibare"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.953205,-0.533383],[166.958263,-0.517673],[166.957397,-0.511329],[166.946712,-0.508748],[166.938987,-0.504183],[166.938048,-0.51052],[166.93724,-0.516516],[166.936798,-0.520199],[166.936135,-0.525195],[166.935475,-0.529816],[166.945307,-0.532274],[166.953205,-0.533383]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-05","iso":"NR-05","name":"Baiti"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.918067,-0.49839],[166.93724,-0.516516],[166.938048,-0.51052],[166.925126,-0.495675],[166.918067,-0.49839]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-06","iso":"NR-06","name":"Boe"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.911993,-0.536965],[166.916352,-0.54754],[166.91827,-0.54035],[166.920094,-0.538799],[166.917918,-0.535083],[166.911993,-0.536965]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-07","iso":"NR-07","name":"Buada"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.935475,-0.529816],[166.936135,-0.525195],[166.928453,-0.522793],[166.920376,-0.520686],[166.916865,-0.524198],[166.916163,-0.529114],[166.917918,-0.535083],[166.920094,-0.538799],[166.925292,-0.534381],[166.935475,-0.529816]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-08","iso":"NR-08","name":"Denigomodu"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.906993,-0.524835],[166.916865,-0.524198],[166.920376,-0.520686],[166.910312,-0.512107],[166.906993,-0.524835]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-09","iso":"NR-09","name":"Ewa"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.925126,-0.495675],[166.938048,-0.51052],[166.938987,-0.504183],[166.931197,-0.49334],[166.925126,-0.495675]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-10","iso":"NR-10","name":"Ijuw"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.955577,-0.497979],[166.938987,-0.504183],[166.946712,-0.508748],[166.957397,-0.511329],[166.955577,-0.497979]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-11","iso":"NR-11","name":"Meneng"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.93264,-0.550668],[166.938813,-0.551853],[166.951345,-0.539158],[166.953205,-0.533383],[166.945307,-0.532274],[166.935475,-0.529816],[166.925292,-0.534381],[166.93264,-0.550668]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-12","iso":"NR-12","name":"Nibok"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.910312,-0.512107],[166.920376,-0.520686],[166.928453,-0.522793],[166.936135,-0.525195],[166.936798,-0.520199],[166.913422,-0.500177],[166.910312,-0.512107]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-13","iso":"NR-13","name":"Uaboe"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.913422,-0.500177],[166.936798,-0.520199],[166.93724,-0.516516],[166.918067,-0.49839],[166.913422,-0.500177]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"NR-14","iso":"NR-14","name":"Yaren"},"geometry":{"type":"MultiPolygon","coordinates":[[[[166.916352,-0.54754],[166.93264,-0.550668],[166.925292,-0.534381],[166.920094,-0.538799],[166.91827,-0.54035],[166.916352,-0.54754]]]]}},
+{"type":"Feature","properties":{"type":"city","id":7626485,"name":"Arijejen","population":2381,"region":"NR-01"},"geometry":{"type":"Point","coordinates":[166.9125,-0.5254]}},
+{"type":"Feature","properties":{"type":"city","id":12129637,"name":"Denigomodu","population":1804,"region":"NR-01"},"geometry":{"type":"Point","coordinates":[166.9126,-0.5257]}},
+{"type":"Feature","properties":{"type":"city","id":11695310,"name":"Menen","population":1400,"region":"NR-11"},"geometry":{"type":"Point","coordinates":[166.9487,-0.5454]}},
+{"type":"Feature","properties":{"type":"city","id":2110419,"name":"Yangor","population":1258,"region":"NR-01"},"geometry":{"type":"Point","coordinates":[166.9105,-0.5354]}},
+{"type":"Feature","properties":{"type":"city","id":7626461,"name":"Yaren","population":1100,"capital":true,"region":"NR-14"},"geometry":{"type":"Point","coordinates":[166.9252,-0.5508]}},
+{"type":"Feature","properties":{"type":"city","id":11695309,"name":"Boe","population":987,"region":"NR-01"},"geometry":{"type":"Point","coordinates":[166.913,-0.541]}},
+{"type":"Feature","properties":{"type":"city","id":7626489,"name":"Arenibek","population":950,"region":"NR-07"},"geometry":{"type":"Point","coordinates":[166.9238,-0.5331]}},
+{"type":"Feature","properties":{"type":"city","id":2110427,"name":"Baiti","population":810,"region":"NR-05"},"geometry":{"type":"Point","coordinates":[166.9295,-0.508]}},
+{"type":"Feature","properties":{"type":"city","id":2110422,"name":"Ronave","population":774,"region":"NR-10"},"geometry":{"type":"Point","coordinates":[166.9433,-0.5035]}},
+{"type":"Feature","properties":{"type":"city","id":11695311,"name":"Nibok","population":571,"region":"NR-12"},"geometry":{"type":"Point","coordinates":[166.9206,-0.5176]}},
+{"type":"Feature","properties":{"type":"city","id":2110444,"name":"Arubo","population":537,"region":"NR-05"},"geometry":{"type":"Point","coordinates":[166.9323,-0.5049]}},
+{"type":"Feature","properties":{"type":"city","id":2110450,"name":"Anabar","population":378,"region":"NR-10"},"geometry":{"type":"Point","coordinates":[166.9533,-0.5084]}},
+{"type":"Feature","properties":{"type":"city","id":2110447,"name":"Anibare","population":373,"region":"NR-04"},"geometry":{"type":"Point","coordinates":[166.9525,-0.5279]}},
+{"type":"Feature","properties":{"type":"city","id":2110421,"name":"Uaboe","population":330,"region":"NR-12"},"geometry":{"type":"Point","coordinates":[166.9238,-0.5139]}},
+{"type":"Feature","properties":{"type":"city","id":2110433,"name":"Ijuw","population":180,"region":"NR-04"},"geometry":{"type":"Point","coordinates":[166.9581,-0.521]}}
+]}

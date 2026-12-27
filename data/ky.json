@@ -1,0 +1,28 @@
+{
+ "type": "FeatureCollection",
+ "name": "Cayman Islands",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "note": "These may not be the present regions: the source has 1, and GeoNames lists 6 at the first level.",
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"CYM+00?","name":"Cayman Islands"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-81.41654,19.37003],[-81.39033,19.35226],[-81.3855,19.33886],[-81.38543,19.32431],[-81.3889,19.30751],[-81.39593,19.28956],[-81.39794,19.27416],[-81.38749,19.26386],[-81.37572,19.27228],[-81.35788,19.27409],[-81.34127,19.27306],[-81.27636,19.26484],[-81.26647,19.26606],[-81.23346,19.28923],[-81.1695,19.29956],[-81.1351,19.29074],[-81.10668,19.29532],[-81.08659,19.30993],[-81.08951,19.33539],[-81.09952,19.34732],[-81.11754,19.35277],[-81.1361,19.35488],[-81.15779,19.35505],[-81.21182,19.34805],[-81.23156,19.35155],[-81.26814,19.36628],[-81.28629,19.36848],[-81.28075,19.35627],[-81.2733,19.34805],[-81.27798,19.34406],[-81.2777,19.34138],[-81.2733,19.33438],[-81.27953,19.34178],[-81.27343,19.3321],[-81.2733,19.32758],[-81.28808,19.33137],[-81.29381,19.33438],[-81.30126,19.32062],[-81.3035,19.30906],[-81.32244,19.30225],[-81.34972,19.30211],[-81.36405,19.31995],[-81.36059,19.3401],[-81.369,19.35908],[-81.37859,19.37582],[-81.37572,19.38898],[-81.39412,19.39476],[-81.40835,19.39021],[-81.41424,19.38235],[-81.41654,19.37003]]],[[[-79.89375,19.67967],[-79.77389,19.71336],[-79.72664,19.73706],[-79.73152,19.7521],[-79.7459,19.75763],[-79.7689,19.75204],[-79.80284,19.73283],[-79.87189,19.70464],[-79.89375,19.67967]]],[[[-80.11316,19.65866],[-80.07797,19.65402],[-80.00392,19.69027],[-79.97794,19.69746],[-79.96426,19.7049],[-79.98103,19.7143],[-80.00874,19.70395],[-80.03783,19.70404],[-80.06209,19.70068],[-80.08154,19.68593],[-80.09855,19.67686],[-80.11316,19.65866]]]]}},
+{"type":"Feature","properties":{"type":"city","id":3580661,"name":"George Town","population":29370,"capital":true,"region":"CYM+00?"},"geometry":{"type":"Point","coordinates":[-81.3744,19.2866]}},
+{"type":"Feature","properties":{"type":"city","id":3580477,"name":"West Bay","population":15335,"region":"CYM+00?"},"geometry":{"type":"Point","coordinates":[-81.3928,19.382]}},
+{"type":"Feature","properties":{"type":"city","id":3580733,"name":"Bodden Town","population":14845,"region":"CYM+00?"},"geometry":{"type":"Point","coordinates":[-81.2542,19.2765]}},
+{"type":"Feature","properties":{"type":"city","id":3580713,"name":"Channel Land","population":12623,"region":"CYM+00?"},"geometry":{"type":"Point","coordinates":[-81.2176,19.3437]}},
+{"type":"Feature","properties":{"type":"city","id":3580590,"name":"Midland Acres","population":12410,"region":"CYM+00?"},"geometry":{"type":"Point","coordinates":[-81.2206,19.2986]}}
+]}

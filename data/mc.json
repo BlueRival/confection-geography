@@ -1,0 +1,23 @@
+{
+ "type": "FeatureCollection",
+ "name": "Monaco",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"MCO+00?","name":"Monaco"},"geometry":{"type":"MultiPolygon","coordinates":[[[[7.36575,43.72273],[7.380723,43.719273],[7.404319,43.717969],[7.417957,43.730904],[7.432845,43.739853],[7.437454,43.743361],[7.426246,43.755464],[7.406969,43.763506],[7.387538,43.757899],[7.372655,43.745832],[7.367263,43.734125],[7.36575,43.72273]]]]}},
+{"type":"Feature","properties":{"type":"city","id":2993458,"name":"Monaco","population":32965,"capital":true,"region":"MCO+00?"},"geometry":{"type":"Point","coordinates":[7.4215,43.7372]}}
+]}

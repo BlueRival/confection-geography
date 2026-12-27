@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "name": "American Samoa",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"ASM-4998","name":"Eastern District","local":"Eastern"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-170.7215,-14.2892],[-170.7148,-14.3008],[-170.7139,-14.3144],[-170.7012,-14.3125],[-170.6926,-14.3148],[-170.6836,-14.3028],[-170.6593,-14.2853],[-170.6423,-14.2807],[-170.5842,-14.2778],[-170.5685,-14.2709],[-170.5673,-14.2586],[-170.5762,-14.2525],[-170.591,-14.2648],[-170.6201,-14.2546],[-170.6614,-14.2524],[-170.6985,-14.2605],[-170.7215,-14.2892]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"ASM-4999","name":"Manu'a Islands","local":"Manu's"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-169.5427,-14.2367],[-169.5348,-14.2411],[-169.5293,-14.2488],[-169.5228,-14.2709],[-169.5043,-14.2706],[-169.4984,-14.266],[-169.4949,-14.2573],[-169.485,-14.262],[-169.4762,-14.2624],[-169.4681,-14.2587],[-169.4602,-14.2504],[-169.4471,-14.2556],[-169.4401,-14.2453],[-169.444,-14.2306],[-169.4639,-14.2232],[-169.5065,-14.2223],[-169.5275,-14.226],[-169.5427,-14.2367]]],[[[-169.6762,-14.1749],[-169.6697,-14.1879],[-169.6601,-14.1891],[-169.6356,-14.177],[-169.6582,-14.1689],[-169.6682,-14.1691],[-169.6762,-14.1749]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"ASM-5000","name":"Rose Atoll"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-168.1731,-14.5237],[-168.1616,-14.5329],[-168.1605,-14.5209],[-168.1635,-14.5198],[-168.1731,-14.5237]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"ASM-5001","name":"Swains Island","local":"Swain's Island"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-171.0865,-11.0603],[-171.0815,-11.0661],[-171.0735,-11.0621],[-171.0728,-11.0525],[-171.0856,-11.0514],[-171.0865,-11.0603]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"ASM-5002","name":"Western District","local":"Western"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-170.7215,-14.2892],[-170.7379,-14.2921],[-170.7726,-14.2914],[-170.7886,-14.2945],[-170.8312,-14.3194],[-170.7555,-14.3671],[-170.7486,-14.3747],[-170.7218,-14.3534],[-170.6926,-14.3148],[-170.7012,-14.3125],[-170.7139,-14.3144],[-170.7148,-14.3008],[-170.7215,-14.2892]]]]}},
+{"type":"Feature","properties":{"type":"city","id":5881576,"name":"Pago Pago","population":11500,"capital":true,"region":"ASM-4998"},"geometry":{"type":"Point","coordinates":[-170.7025,-14.2781]}},
+{"type":"Feature","properties":{"type":"city","id":5881192,"name":"Tāfuna","population":7988,"region":"ASM-5002"},"geometry":{"type":"Point","coordinates":[-170.72,-14.3358]}},
+{"type":"Feature","properties":{"type":"city","id":5881535,"name":"Nu‘uuli","population":5000,"region":"ASM-5002"},"geometry":{"type":"Point","coordinates":[-170.6975,-14.3158]}},
+{"type":"Feature","properties":{"type":"city","id":5881347,"name":"Leone","population":4050,"region":"ASM-5002"},"geometry":{"type":"Point","coordinates":[-170.785,-14.3439]}},
+{"type":"Feature","properties":{"type":"city","id":5881224,"name":"Faleniu","population":3200,"region":"ASM-5002"},"geometry":{"type":"Point","coordinates":[-170.7444,-14.3325]}},
+{"type":"Feature","properties":{"type":"city","id":5881287,"name":"Ili‘ili","population":3073,"region":"ASM-5002"},"geometry":{"type":"Point","coordinates":[-170.7469,-14.3517]}},
+{"type":"Feature","properties":{"type":"city","id":5880828,"name":"Aūa","population":2124,"region":"ASM-4998"},"geometry":{"type":"Point","coordinates":[-170.6653,-14.2703]}},
+{"type":"Feature","properties":{"type":"city","id":5881241,"name":"Fagatogo","population":1868,"region":"ASM-4998"},"geometry":{"type":"Point","coordinates":[-170.69,-14.2825]}},
+{"type":"Feature","properties":{"type":"city","id":5881165,"name":"Ta`ū","population":873,"region":"ASM-4999"},"geometry":{"type":"Point","coordinates":[-169.5144,-14.2336]}},
+{"type":"Feature","properties":{"type":"city","id":5881231,"name":"Faga‘alu","population":731,"region":"ASM-4998"},"geometry":{"type":"Point","coordinates":[-170.6836,-14.2964]}},
+{"type":"Feature","properties":{"type":"city","id":5880737,"name":"Utulei","population":683,"region":"ASM-4998"},"geometry":{"type":"Point","coordinates":[-170.6831,-14.2869]}},
+{"type":"Feature","properties":{"type":"city","id":5881544,"name":"Ofu","population":254,"region":"ASM-4999"},"geometry":{"type":"Point","coordinates":[-169.6785,-14.1712]}},
+{"type":"Feature","properties":{"type":"city","id":5881150,"name":"Taulaga","population":37,"region":"ASM-5001"},"geometry":{"type":"Point","coordinates":[-171.0883,-11.0553]}},
+{"type":"Feature","properties":{"type":"city","id":5881254,"name":"Faleāsao","region":"ASM-4999"},"geometry":{"type":"Point","coordinates":[-169.5128,-14.2222]}}
+]}

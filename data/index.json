@@ -1,0 +1,1839 @@
+{
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "files": [
+  {
+   "id": "world",
+   "name": "World",
+   "file": "world.json"
+  },
+  {
+   "id": "us-counties",
+   "name": "Counties of the United States",
+   "file": "us-counties.json"
+  }
+ ],
+ "countries": [
+  {
+   "id": "AD",
+   "name": "Andorra",
+   "file": "ad.json",
+   "regions": 7,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "AE",
+   "name": "United Arab Emirates",
+   "file": "ae.json",
+   "regions": 9,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 9, and GeoNames lists 7 at the first level."
+  },
+  {
+   "id": "AF",
+   "name": "Afghanistan",
+   "file": "af.json",
+   "regions": 34,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "AG",
+   "name": "Antigua and Barbuda",
+   "file": "ag.json",
+   "regions": 8,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "AI",
+   "name": "Anguilla",
+   "file": "ai.json",
+   "regions": 15,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "AL",
+   "name": "Albania",
+   "file": "al.json",
+   "regions": 12,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "AM",
+   "name": "Armenia",
+   "file": "am.json",
+   "regions": 11,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "AO",
+   "name": "Angola",
+   "file": "ao.json",
+   "regions": 18,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 18, and GeoNames lists 21 at the first level."
+  },
+  {
+   "id": "AQ",
+   "name": "Antarctica",
+   "file": "aq.json",
+   "regions": 2,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "AR",
+   "name": "Argentina",
+   "file": "ar.json",
+   "regions": 24,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "AS",
+   "name": "American Samoa",
+   "file": "as.json",
+   "regions": 5,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "AT",
+   "name": "Austria",
+   "file": "at.json",
+   "regions": 9,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "AU",
+   "name": "Australia",
+   "file": "au.json",
+   "regions": 13,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 13, and GeoNames lists 8 at the first level."
+  },
+  {
+   "id": "AW",
+   "name": "Aruba",
+   "file": "aw.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "AX",
+   "name": "Åland",
+   "file": "ax.json",
+   "regions": 11,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 11, and GeoNames lists 3 at the first level."
+  },
+  {
+   "id": "AZ",
+   "name": "Azerbaijan",
+   "file": "az.json",
+   "regions": 78,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 78, and GeoNames lists 71 at the first level."
+  },
+  {
+   "id": "BA",
+   "name": "Bosnia and Herzegovina",
+   "file": "ba.json",
+   "regions": 3,
+   "source": "geoBoundaries (Wikimedia Commons, 2013)"
+  },
+  {
+   "id": "BB",
+   "name": "Barbados",
+   "file": "bb.json",
+   "regions": 11,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BD",
+   "name": "Bangladesh",
+   "file": "bd.json",
+   "regions": 8,
+   "source": "geoBoundaries (geoBoundaries, Wikimedia Commons, 2015)"
+  },
+  {
+   "id": "BE",
+   "name": "Belgium",
+   "file": "be.json",
+   "regions": 3,
+   "source": "geoBoundaries (Eurostat- European Commission, 2022)"
+  },
+  {
+   "id": "BF",
+   "name": "Burkina Faso",
+   "file": "bf.json",
+   "regions": 13,
+   "source": "geoBoundaries (World Bank, 2017)"
+  },
+  {
+   "id": "BG",
+   "name": "Bulgaria",
+   "file": "bg.json",
+   "regions": 28,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BH",
+   "name": "Bahrain",
+   "file": "bh.json",
+   "regions": 5,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 5, and GeoNames lists 4 at the first level."
+  },
+  {
+   "id": "BI",
+   "name": "Burundi",
+   "file": "bi.json",
+   "regions": 17,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 17, and GeoNames lists 16 at the first level."
+  },
+  {
+   "id": "BJ",
+   "name": "Benin",
+   "file": "bj.json",
+   "regions": 12,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BL",
+   "name": "Saint Barthélemy",
+   "file": "bl.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BM",
+   "name": "Bermuda",
+   "file": "bm.json",
+   "regions": 11,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BN",
+   "name": "Brunei",
+   "file": "bn.json",
+   "regions": 4,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BO",
+   "name": "Bolivia",
+   "file": "bo.json",
+   "regions": 9,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BQ",
+   "name": "Bonaire, Saint Eustatius and Saba ",
+   "file": "bq.json",
+   "regions": 3,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BR",
+   "name": "Brazil",
+   "file": "br.json",
+   "regions": 27,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BS",
+   "name": "The Bahamas",
+   "file": "bs.json",
+   "regions": 32,
+   "source": "geoBoundaries (Haiti GeoPortal, 09-09-2017 to 24-08-2020)"
+  },
+  {
+   "id": "BT",
+   "name": "Bhutan",
+   "file": "bt.json",
+   "regions": 20,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BV",
+   "name": "Bouvet Island",
+   "file": "bv.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BW",
+   "name": "Botswana",
+   "file": "bw.json",
+   "regions": 15,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 15, and GeoNames lists 16 at the first level."
+  },
+  {
+   "id": "BY",
+   "name": "Belarus",
+   "file": "by.json",
+   "regions": 7,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "BZ",
+   "name": "Belize",
+   "file": "bz.json",
+   "regions": 6,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CA",
+   "name": "Canada",
+   "file": "ca.json",
+   "regions": 13,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CC",
+   "name": "Cocos Islands",
+   "file": "cc.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CD",
+   "name": "Democratic Republic of the Congo",
+   "file": "cd.json",
+   "regions": 11,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 11, and GeoNames lists 26 at the first level."
+  },
+  {
+   "id": "CF",
+   "name": "Central African Republic",
+   "file": "cf.json",
+   "regions": 17,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 17, and GeoNames lists 20 at the first level."
+  },
+  {
+   "id": "CG",
+   "name": "Republic of the Congo",
+   "file": "cg.json",
+   "regions": 12,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CH",
+   "name": "Switzerland",
+   "file": "ch.json",
+   "regions": 26,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CI",
+   "name": "Ivory Coast",
+   "file": "ci.json",
+   "regions": 14,
+   "source": "geoBoundaries (World Bank Group, OCHA Côte d’Ivoire, 2016)"
+  },
+  {
+   "id": "CK",
+   "name": "Cook Islands",
+   "file": "ck.json",
+   "regions": 11,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CL",
+   "name": "Chile",
+   "file": "cl.json",
+   "regions": 16,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CM",
+   "name": "Cameroon",
+   "file": "cm.json",
+   "regions": 10,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CN",
+   "name": "People's Republic of China",
+   "file": "cn.json",
+   "regions": 32,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 32, and GeoNames lists 31 at the first level."
+  },
+  {
+   "id": "CO",
+   "name": "Colombia",
+   "file": "co.json",
+   "regions": 34,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CR",
+   "name": "Costa Rica",
+   "file": "cr.json",
+   "regions": 7,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CU",
+   "name": "Cuba",
+   "file": "cu.json",
+   "regions": 17,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 17, and GeoNames lists 16 at the first level."
+  },
+  {
+   "id": "CV",
+   "name": "Cape Verde",
+   "file": "cv.json",
+   "regions": 22,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CW",
+   "name": "Curaçao",
+   "file": "cw.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CX",
+   "name": "Christmas Island",
+   "file": "cx.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CY",
+   "name": "Cyprus",
+   "file": "cy.json",
+   "regions": 6,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "CZ",
+   "name": "Czech Republic",
+   "file": "cz.json",
+   "regions": 14,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "DE",
+   "name": "Germany",
+   "file": "de.json",
+   "regions": 16,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "DJ",
+   "name": "Djibouti",
+   "file": "dj.json",
+   "regions": 6,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "DK",
+   "name": "Denmark",
+   "file": "dk.json",
+   "regions": 5,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "DM",
+   "name": "Dominica",
+   "file": "dm.json",
+   "regions": 10,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "DO",
+   "name": "Dominican Republic",
+   "file": "do.json",
+   "regions": 32,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "DZ",
+   "name": "Algeria",
+   "file": "dz.json",
+   "regions": 48,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 48, and GeoNames lists 58 at the first level."
+  },
+  {
+   "id": "EC",
+   "name": "Ecuador",
+   "file": "ec.json",
+   "regions": 24,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "EE",
+   "name": "Estonia",
+   "file": "ee.json",
+   "regions": 15,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "EG",
+   "name": "Egypt",
+   "file": "eg.json",
+   "regions": 27,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "EH",
+   "name": "Western Sahara",
+   "file": "eh.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "ER",
+   "name": "Eritrea",
+   "file": "er.json",
+   "regions": 6,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "ES",
+   "name": "Spain",
+   "file": "es.json",
+   "regions": 19,
+   "source": "geoBoundaries (Instituto de Geografico Nacional, 2017)"
+  },
+  {
+   "id": "ET",
+   "name": "Ethiopia",
+   "file": "et.json",
+   "regions": 11,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 11, and GeoNames lists 14 at the first level."
+  },
+  {
+   "id": "FI",
+   "name": "Finland",
+   "file": "fi.json",
+   "regions": 18,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "FJ",
+   "name": "Fiji",
+   "file": "fj.json",
+   "regions": 5,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "FK",
+   "name": "Falkland Islands",
+   "file": "fk.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "FM",
+   "name": "Federated States of Micronesia",
+   "file": "fm.json",
+   "regions": 4,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "FO",
+   "name": "Faroe Islands",
+   "file": "fo.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 6 at the first level."
+  },
+  {
+   "id": "FR",
+   "name": "France",
+   "file": "fr.json",
+   "regions": 13,
+   "source": "geoBoundaries (Institut national de l'information géographique et forestière (IGN-F), 2022)"
+  },
+  {
+   "id": "GA",
+   "name": "Gabon",
+   "file": "ga.json",
+   "regions": 9,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "GB",
+   "name": "United Kingdom",
+   "file": "gb.json",
+   "regions": 4,
+   "source": "geoBoundaries (Eurostat- European Commission, 2021)"
+  },
+  {
+   "id": "GD",
+   "name": "Grenada",
+   "file": "gd.json",
+   "regions": 7,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "GE",
+   "name": "Georgia",
+   "file": "ge.json",
+   "regions": 12,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "GF",
+   "name": "French Guiana",
+   "file": "gf.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "GG",
+   "name": "Guernsey",
+   "file": "gg.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 11 at the first level."
+  },
+  {
+   "id": "GH",
+   "name": "Ghana",
+   "file": "gh.json",
+   "regions": 10,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 10, and GeoNames lists 16 at the first level."
+  },
+  {
+   "id": "GI",
+   "name": "Gibraltar",
+   "file": "gi.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "GL",
+   "name": "Greenland",
+   "file": "gl.json",
+   "regions": 6,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 6, and GeoNames lists 5 at the first level."
+  },
+  {
+   "id": "GM",
+   "name": "The Gambia",
+   "file": "gm.json",
+   "regions": 6,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "GN",
+   "name": "Guinea",
+   "file": "gn.json",
+   "regions": 8,
+   "source": "geoBoundaries (World Food Programme, OCHA ROWCA, 2017)"
+  },
+  {
+   "id": "GP",
+   "name": "Guadeloupe",
+   "file": "gp.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "GQ",
+   "name": "Equatorial Guinea",
+   "file": "gq.json",
+   "regions": 7,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 7, and GeoNames lists 8 at the first level."
+  },
+  {
+   "id": "GR",
+   "name": "Greece",
+   "file": "gr.json",
+   "regions": 14,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "GS",
+   "name": "South Georgia and the South Sandwich Islands",
+   "file": "gs.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "GT",
+   "name": "Guatemala",
+   "file": "gt.json",
+   "regions": 22,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "GU",
+   "name": "Guam",
+   "file": "gu.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 19 at the first level."
+  },
+  {
+   "id": "GW",
+   "name": "Guinea-Bissau",
+   "file": "gw.json",
+   "regions": 9,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "GY",
+   "name": "Guyana",
+   "file": "gy.json",
+   "regions": 10,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "HK",
+   "name": "Hong Kong",
+   "file": "hk.json",
+   "regions": 18,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "HM",
+   "name": "Heard Island and McDonald Islands",
+   "file": "hm.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "HN",
+   "name": "Honduras",
+   "file": "hn.json",
+   "regions": 18,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "HR",
+   "name": "Croatia",
+   "file": "hr.json",
+   "regions": 21,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "HT",
+   "name": "Haiti",
+   "file": "ht.json",
+   "regions": 10,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "HU",
+   "name": "Hungary",
+   "file": "hu.json",
+   "regions": 19,
+   "source": "geoBoundaries (geoBoundaries, Wikimedia Commons, 2011)"
+  },
+  {
+   "id": "ID",
+   "name": "Indonesia",
+   "file": "id.json",
+   "regions": 33,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 33, and GeoNames lists 38 at the first level."
+  },
+  {
+   "id": "IE",
+   "name": "Ireland",
+   "file": "ie.json",
+   "regions": 34,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 34, and GeoNames lists 4 at the first level."
+  },
+  {
+   "id": "IL",
+   "name": "Israel",
+   "file": "il.json",
+   "regions": 6,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 6, and GeoNames lists 7 at the first level."
+  },
+  {
+   "id": "IM",
+   "name": "Isle of Man",
+   "file": "im.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 24 at the first level."
+  },
+  {
+   "id": "IN",
+   "name": "India",
+   "file": "in.json",
+   "regions": 36,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "IO",
+   "name": "British Indian Ocean Territory",
+   "file": "io.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "IQ",
+   "name": "Iraq",
+   "file": "iq.json",
+   "regions": 18,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 18, and GeoNames lists 19 at the first level."
+  },
+  {
+   "id": "IR",
+   "name": "Iran",
+   "file": "ir.json",
+   "regions": 31,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "IS",
+   "name": "Iceland",
+   "file": "is.json",
+   "regions": 9,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 9, and GeoNames lists 8 at the first level."
+  },
+  {
+   "id": "IT",
+   "name": "Italy",
+   "file": "it.json",
+   "regions": 20,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "JE",
+   "name": "Jersey",
+   "file": "je.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 12 at the first level."
+  },
+  {
+   "id": "JM",
+   "name": "Jamaica",
+   "file": "jm.json",
+   "regions": 14,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "JO",
+   "name": "Jordan",
+   "file": "jo.json",
+   "regions": 12,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "JP",
+   "name": "Japan",
+   "file": "jp.json",
+   "regions": 47,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "KE",
+   "name": "Kenya",
+   "file": "ke.json",
+   "regions": 47,
+   "source": "geoBoundaries (RCMRD GeoPortal, Africa GeoPortal, 2020)"
+  },
+  {
+   "id": "KG",
+   "name": "Kyrgyzstan",
+   "file": "kg.json",
+   "regions": 8,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 8, and GeoNames lists 9 at the first level."
+  },
+  {
+   "id": "KH",
+   "name": "Cambodia",
+   "file": "kh.json",
+   "regions": 24,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 24, and GeoNames lists 25 at the first level."
+  },
+  {
+   "id": "KI",
+   "name": "Kiribati",
+   "file": "ki.json",
+   "regions": 2,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 2, and GeoNames lists 3 at the first level."
+  },
+  {
+   "id": "KM",
+   "name": "Comoros",
+   "file": "km.json",
+   "regions": 3,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "KN",
+   "name": "Saint Kitts and Nevis",
+   "file": "kn.json",
+   "regions": 14,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "KP",
+   "name": "North Korea",
+   "file": "kp.json",
+   "regions": 11,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 11, and GeoNames lists 13 at the first level."
+  },
+  {
+   "id": "KR",
+   "name": "South Korea",
+   "file": "kr.json",
+   "regions": 17,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "KW",
+   "name": "Kuwait",
+   "file": "kw.json",
+   "regions": 6,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "KY",
+   "name": "Cayman Islands",
+   "file": "ky.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 6 at the first level."
+  },
+  {
+   "id": "KZ",
+   "name": "Kazakhstan",
+   "file": "kz.json",
+   "regions": 17,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 17, and GeoNames lists 21 at the first level."
+  },
+  {
+   "id": "LA",
+   "name": "Laos",
+   "file": "la.json",
+   "regions": 17,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 17, and GeoNames lists 18 at the first level."
+  },
+  {
+   "id": "LB",
+   "name": "Lebanon",
+   "file": "lb.json",
+   "regions": 6,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 6, and GeoNames lists 8 at the first level."
+  },
+  {
+   "id": "LC",
+   "name": "Saint Lucia",
+   "file": "lc.json",
+   "regions": 10,
+   "source": "geoBoundaries (Wikimedia Commons, Wikimedia Commons, 2015)"
+  },
+  {
+   "id": "LI",
+   "name": "Liechtenstein",
+   "file": "li.json",
+   "regions": 11,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "LK",
+   "name": "Sri Lanka",
+   "file": "lk.json",
+   "regions": 9,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "LR",
+   "name": "Liberia",
+   "file": "lr.json",
+   "regions": 15,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "LS",
+   "name": "Lesotho",
+   "file": "ls.json",
+   "regions": 10,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "LT",
+   "name": "Lithuania",
+   "file": "lt.json",
+   "regions": 10,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "LU",
+   "name": "Luxembourg",
+   "file": "lu.json",
+   "regions": 3,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 3, and GeoNames lists 12 at the first level."
+  },
+  {
+   "id": "LV",
+   "name": "Latvia",
+   "file": "lv.json",
+   "regions": 43,
+   "source": "geoBoundaries (Geoportal of Latvia, 2021)"
+  },
+  {
+   "id": "LY",
+   "name": "Libya",
+   "file": "ly.json",
+   "regions": 22,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "MA",
+   "name": "Morocco",
+   "file": "ma.json",
+   "regions": 16,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 16, and GeoNames lists 12 at the first level."
+  },
+  {
+   "id": "MC",
+   "name": "Monaco",
+   "file": "mc.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "MD",
+   "name": "Moldova",
+   "file": "md.json",
+   "regions": 37,
+   "source": "geoBoundaries (UNHCR, OCHA FISS, 2020)"
+  },
+  {
+   "id": "ME",
+   "name": "Montenegro",
+   "file": "me.json",
+   "regions": 21,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 21, and GeoNames lists 25 at the first level."
+  },
+  {
+   "id": "MF",
+   "name": "Saint Martin",
+   "file": "mf.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "MG",
+   "name": "Madagascar",
+   "file": "mg.json",
+   "regions": 22,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 22, and GeoNames lists 23 at the first level."
+  },
+  {
+   "id": "MH",
+   "name": "Marshall Islands",
+   "file": "mh.json",
+   "regions": 2,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 2, and GeoNames lists 33 at the first level."
+  },
+  {
+   "id": "MK",
+   "name": "North Macedonia",
+   "file": "mk.json",
+   "regions": 84,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 84, and GeoNames lists 71 at the first level."
+  },
+  {
+   "id": "ML",
+   "name": "Mali",
+   "file": "ml.json",
+   "regions": 9,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 9, and GeoNames lists 11 at the first level."
+  },
+  {
+   "id": "MM",
+   "name": "Myanmar",
+   "file": "mm.json",
+   "regions": 14,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 14, and GeoNames lists 15 at the first level."
+  },
+  {
+   "id": "MN",
+   "name": "Mongolia",
+   "file": "mn.json",
+   "regions": 22,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "MO",
+   "name": "Macau",
+   "file": "mo.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 8 at the first level."
+  },
+  {
+   "id": "MP",
+   "name": "Northern Mariana Islands",
+   "file": "mp.json",
+   "regions": 4,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "MQ",
+   "name": "Martinique",
+   "file": "mq.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "MR",
+   "name": "Mauritania",
+   "file": "mr.json",
+   "regions": 13,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 13, and GeoNames lists 15 at the first level."
+  },
+  {
+   "id": "MS",
+   "name": "Montserrat",
+   "file": "ms.json",
+   "regions": 3,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "MT",
+   "name": "Malta",
+   "file": "mt.json",
+   "regions": 68,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 68, and GeoNames lists 6 at the first level."
+  },
+  {
+   "id": "MU",
+   "name": "Mauritius",
+   "file": "mu.json",
+   "regions": 16,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 16, and GeoNames lists 12 at the first level."
+  },
+  {
+   "id": "MV",
+   "name": "Maldives",
+   "file": "mv.json",
+   "regions": 21,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "MW",
+   "name": "Malawi",
+   "file": "mw.json",
+   "regions": 28,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 28, and GeoNames lists 3 at the first level."
+  },
+  {
+   "id": "MX",
+   "name": "Mexico",
+   "file": "mx.json",
+   "regions": 33,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "MY",
+   "name": "Malaysia",
+   "file": "my.json",
+   "regions": 16,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "MZ",
+   "name": "Mozambique",
+   "file": "mz.json",
+   "regions": 11,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "NA",
+   "name": "Namibia",
+   "file": "na.json",
+   "regions": 13,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 13, and GeoNames lists 14 at the first level."
+  },
+  {
+   "id": "NC",
+   "name": "New Caledonia",
+   "file": "nc.json",
+   "regions": 3,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "NE",
+   "name": "Niger",
+   "file": "ne.json",
+   "regions": 8,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "NF",
+   "name": "Norfolk Island",
+   "file": "nf.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "NG",
+   "name": "Nigeria",
+   "file": "ng.json",
+   "regions": 37,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "NI",
+   "name": "Nicaragua",
+   "file": "ni.json",
+   "regions": 17,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "NL",
+   "name": "Netherlands",
+   "file": "nl.json",
+   "regions": 12,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "NO",
+   "name": "Norway",
+   "file": "no.json",
+   "regions": 19,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 19, and GeoNames lists 15 at the first level."
+  },
+  {
+   "id": "NP",
+   "name": "Nepal",
+   "file": "np.json",
+   "regions": 7,
+   "source": "geoBoundaries (Survey Department of Nepal, 2020)"
+  },
+  {
+   "id": "NR",
+   "name": "Nauru",
+   "file": "nr.json",
+   "regions": 14,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "NU",
+   "name": "Niue",
+   "file": "nu.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "NZ",
+   "name": "New Zealand",
+   "file": "nz.json",
+   "regions": 17,
+   "source": "geoBoundaries (NZ Stats, 2017)"
+  },
+  {
+   "id": "OM",
+   "name": "Oman",
+   "file": "om.json",
+   "regions": 11,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "PA",
+   "name": "Panama",
+   "file": "pa.json",
+   "regions": 12,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 12, and GeoNames lists 14 at the first level."
+  },
+  {
+   "id": "PE",
+   "name": "Peru",
+   "file": "pe.json",
+   "regions": 26,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "PF",
+   "name": "French Polynesia",
+   "file": "pf.json",
+   "regions": 5,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "PG",
+   "name": "Papua New Guinea",
+   "file": "pg.json",
+   "regions": 22,
+   "source": "geoBoundaries (Papua New Guinea National Statistics Office, OCHA ROAP, 2019)"
+  },
+  {
+   "id": "PH",
+   "name": "Philippines",
+   "file": "ph.json",
+   "regions": 17,
+   "source": "geoBoundaries (National Mapping and Resource Information Authority (NAMRIA), Philippines Statistics Authority (PSA), OCHA Philippines, 2020)"
+  },
+  {
+   "id": "PK",
+   "name": "Pakistan",
+   "file": "pk.json",
+   "regions": 7,
+   "source": "geoBoundaries (geoBoundaries, Wikipedia, 2019)"
+  },
+  {
+   "id": "PL",
+   "name": "Poland",
+   "file": "pl.json",
+   "regions": 16,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "PM",
+   "name": "Saint Pierre and Miquelon",
+   "file": "pm.json",
+   "regions": 2,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "PN",
+   "name": "Pitcairn Islands",
+   "file": "pn.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "PR",
+   "name": "Puerto Rico",
+   "file": "pr.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 78 at the first level."
+  },
+  {
+   "id": "PS",
+   "name": "Palestine",
+   "file": "ps.json",
+   "regions": 2,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "PT",
+   "name": "Portugal",
+   "file": "pt.json",
+   "regions": 20,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "PW",
+   "name": "Palau",
+   "file": "pw.json",
+   "regions": 16,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "PY",
+   "name": "Paraguay",
+   "file": "py.json",
+   "regions": 18,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "QA",
+   "name": "Qatar",
+   "file": "qa.json",
+   "regions": 8,
+   "source": "geoBoundaries (geoBoundaries, Qatar Open Data Portal, 2015)"
+  },
+  {
+   "id": "RE",
+   "name": "Reunion",
+   "file": "re.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "RO",
+   "name": "Romania",
+   "file": "ro.json",
+   "regions": 42,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "RS",
+   "name": "Serbia",
+   "file": "rs.json",
+   "regions": 25,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 25, and GeoNames lists 2 at the first level."
+  },
+  {
+   "id": "RU",
+   "name": "Russia",
+   "file": "ru.json",
+   "regions": 84,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "RW",
+   "name": "Rwanda",
+   "file": "rw.json",
+   "regions": 5,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SA",
+   "name": "Saudi Arabia",
+   "file": "sa.json",
+   "regions": 13,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SB",
+   "name": "Solomon Islands",
+   "file": "sb.json",
+   "regions": 10,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SC",
+   "name": "Seychelles",
+   "file": "sc.json",
+   "regions": 26,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 26, and GeoNames lists 28 at the first level."
+  },
+  {
+   "id": "SD",
+   "name": "Sudan",
+   "file": "sd.json",
+   "regions": 17,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 17, and GeoNames lists 18 at the first level."
+  },
+  {
+   "id": "SE",
+   "name": "Sweden",
+   "file": "se.json",
+   "regions": 21,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SG",
+   "name": "Singapore",
+   "file": "sg.json",
+   "regions": 5,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SH",
+   "name": "Saint Helena",
+   "file": "sh.json",
+   "regions": 3,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SI",
+   "name": "Slovenia",
+   "file": "si.json",
+   "regions": 193,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 193, and GeoNames lists 212 at the first level."
+  },
+  {
+   "id": "SJ",
+   "name": "Svalbard and Jan Mayen",
+   "file": "sj.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 2 at the first level."
+  },
+  {
+   "id": "SK",
+   "name": "Slovakia",
+   "file": "sk.json",
+   "regions": 8,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SL",
+   "name": "Sierra Leone",
+   "file": "sl.json",
+   "regions": 4,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 4, and GeoNames lists 5 at the first level."
+  },
+  {
+   "id": "SM",
+   "name": "San Marino",
+   "file": "sm.json",
+   "regions": 9,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SN",
+   "name": "Senegal",
+   "file": "sn.json",
+   "regions": 14,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SO",
+   "name": "Somalia",
+   "file": "so.json",
+   "regions": 14,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 14, and GeoNames lists 18 at the first level."
+  },
+  {
+   "id": "SR",
+   "name": "Suriname",
+   "file": "sr.json",
+   "regions": 10,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SS",
+   "name": "South Sudan",
+   "file": "ss.json",
+   "regions": 10,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "ST",
+   "name": "São Tomé and Príncipe",
+   "file": "st.json",
+   "regions": 2,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SV",
+   "name": "El Salvador",
+   "file": "sv.json",
+   "regions": 14,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SX",
+   "name": "Sint Maarten",
+   "file": "sx.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "SY",
+   "name": "Syria",
+   "file": "sy.json",
+   "regions": 14,
+   "source": "geoBoundaries (United Nations Cartographic Section (UNCS) and United Nations Office for the Coordination of Humanitarian Affairs (UNOCHA), OCHA ROSC, 2017)"
+  },
+  {
+   "id": "SZ",
+   "name": "Eswatini",
+   "file": "sz.json",
+   "regions": 4,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "TC",
+   "name": "Turks and Caicos Islands",
+   "file": "tc.json",
+   "regions": 6,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "TD",
+   "name": "Chad",
+   "file": "td.json",
+   "regions": 23,
+   "source": "geoBoundaries (UNHCR Operational Data Portal, 2024)"
+  },
+  {
+   "id": "TF",
+   "name": "French Southern and Antarctic Lands",
+   "file": "tf.json",
+   "regions": 4,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 4, and GeoNames lists 5 at the first level."
+  },
+  {
+   "id": "TG",
+   "name": "Togo",
+   "file": "tg.json",
+   "regions": 5,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "TH",
+   "name": "Thailand",
+   "file": "th.json",
+   "regions": 77,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "TJ",
+   "name": "Tajikistan",
+   "file": "tj.json",
+   "regions": 5,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "TK",
+   "name": "Tokelau",
+   "file": "tk.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 3 at the first level."
+  },
+  {
+   "id": "TL",
+   "name": "East Timor",
+   "file": "tl.json",
+   "regions": 13,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "TM",
+   "name": "Turkmenistan",
+   "file": "tm.json",
+   "regions": 5,
+   "source": "geoBoundaries (geoBoundaries, Wikimedia, 2007)"
+  },
+  {
+   "id": "TN",
+   "name": "Tunisia",
+   "file": "tn.json",
+   "regions": 23,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 23, and GeoNames lists 24 at the first level."
+  },
+  {
+   "id": "TO",
+   "name": "Tonga",
+   "file": "to.json",
+   "regions": 5,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "TR",
+   "name": "Turkey",
+   "file": "tr.json",
+   "regions": 81,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "TT",
+   "name": "Trinidad and Tobago",
+   "file": "tt.json",
+   "regions": 16,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 16, and GeoNames lists 15 at the first level."
+  },
+  {
+   "id": "TV",
+   "name": "Tuvalu",
+   "file": "tv.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 8 at the first level."
+  },
+  {
+   "id": "TW",
+   "name": "Taiwan",
+   "file": "tw.json",
+   "regions": 21,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 21, and GeoNames lists 4 at the first level."
+  },
+  {
+   "id": "TZ",
+   "name": "Tanzania",
+   "file": "tz.json",
+   "regions": 31,
+   "source": "geoBoundaries (Tanzania National Bureau of Statistics, 2019)"
+  },
+  {
+   "id": "UA",
+   "name": "Ukraine",
+   "file": "ua.json",
+   "regions": 27,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "UG",
+   "name": "Uganda",
+   "file": "ug.json",
+   "regions": 4,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "UM",
+   "name": "United States Minor Outlying Islands",
+   "file": "um.json",
+   "regions": 8,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 8, and GeoNames lists 9 at the first level."
+  },
+  {
+   "id": "US",
+   "name": "United States of America",
+   "file": "us.json",
+   "regions": 51,
+   "source": "United States Census Bureau, cartographic boundary files 2024"
+  },
+  {
+   "id": "UY",
+   "name": "Uruguay",
+   "file": "uy.json",
+   "regions": 19,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "UZ",
+   "name": "Uzbekistan",
+   "file": "uz.json",
+   "regions": 14,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "VA",
+   "name": "Vatican City",
+   "file": "va.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "VC",
+   "name": "Saint Vincent and the Grenadines",
+   "file": "vc.json",
+   "regions": 6,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "VE",
+   "name": "Venezuela",
+   "file": "ve.json",
+   "regions": 26,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "VG",
+   "name": "British Virgin Islands",
+   "file": "vg.json",
+   "regions": 1,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "VI",
+   "name": "United States Virgin Islands",
+   "file": "vi.json",
+   "regions": 3,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "VN",
+   "name": "Vietnam",
+   "file": "vn.json",
+   "regions": 63,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 63, and GeoNames lists 34 at the first level."
+  },
+  {
+   "id": "VU",
+   "name": "Vanuatu",
+   "file": "vu.json",
+   "regions": 6,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "WF",
+   "name": "Wallis and Futuna",
+   "file": "wf.json",
+   "regions": 3,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "WS",
+   "name": "Samoa",
+   "file": "ws.json",
+   "regions": 11,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "XK",
+   "name": "Kosovo",
+   "file": "xk.json",
+   "regions": 7,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "YE",
+   "name": "Yemen",
+   "file": "ye.json",
+   "regions": 21,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 21, and GeoNames lists 22 at the first level."
+  },
+  {
+   "id": "YT",
+   "name": "Mayotte",
+   "file": "yt.json",
+   "regions": 1,
+   "source": "Natural Earth",
+   "note": "These may not be the present regions: the source has 1, and GeoNames lists 17 at the first level."
+  },
+  {
+   "id": "ZA",
+   "name": "South Africa",
+   "file": "za.json",
+   "regions": 9,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "ZM",
+   "name": "Zambia",
+   "file": "zm.json",
+   "regions": 10,
+   "source": "Natural Earth"
+  },
+  {
+   "id": "ZW",
+   "name": "Zimbabwe",
+   "file": "zw.json",
+   "regions": 10,
+   "source": "Natural Earth"
+  }
+ ]
+}

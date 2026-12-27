@@ -1,0 +1,56 @@
+{
+ "type": "FeatureCollection",
+ "name": "Antigua and Barbuda",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"AG-10","iso":"AG-10","name":"Barbuda","kind":"Dependency"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.87385,17.69115],[-61.86974,17.67548],[-61.86392,17.66014],[-61.85936,17.64179],[-61.85729,17.60098],[-61.8518,17.58657],[-61.83894,17.59333],[-61.79475,17.57612],[-61.77697,17.56342],[-61.77066,17.54556],[-61.75357,17.5515],[-61.74328,17.55061],[-61.7364,17.55402],[-61.72964,17.57282],[-61.72777,17.58845],[-61.72875,17.60497],[-61.73591,17.63491],[-61.74328,17.65135],[-61.75426,17.66877],[-61.76818,17.68464],[-61.78429,17.69636],[-61.79727,17.6988],[-61.81823,17.69184],[-61.83145,17.69636],[-61.82457,17.69937],[-61.81786,17.70319],[-61.8378,17.72769],[-61.85167,17.72028],[-61.85643,17.70108],[-61.84919,17.69013],[-61.83121,17.68049],[-61.82502,17.65795],[-61.82649,17.63247],[-61.83145,17.61384],[-61.84317,17.62018],[-61.84317,17.62958],[-61.83922,17.64143],[-61.83894,17.65542],[-61.84423,17.66596],[-61.8601,17.68423],[-61.8662,17.69636],[-61.86783,17.70409],[-61.86937,17.70734],[-61.87304,17.71064],[-61.87385,17.69115]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AG-11","iso":"AG-11","name":"Redonda","kind":"Dependency"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-62.34826,16.93366],[-62.34707,16.93197],[-62.34446,16.93253],[-62.34306,16.93506],[-62.34306,16.9409],[-62.34461,16.9404],[-62.34728,16.93738],[-62.34826,16.93366]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AG-03","iso":"AG-03","name":"Saint George","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.79337,17.16494],[-61.79156,17.1449],[-61.80584,17.14388],[-61.80482,17.12347],[-61.79666,17.11633],[-61.7936,17.0949],[-61.79564,17.08367],[-61.78135,17.07449],[-61.77421,17.07143],[-61.76707,17.08571],[-61.75584,17.0898],[-61.75686,17.1],[-61.76196,17.10816],[-61.75642,17.11416],[-61.77302,17.12653],[-61.78067,17.14716],[-61.79337,17.16494]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AG-04","iso":"AG-04","name":"Saint John","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.8662,17.08686],[-61.8538,17.0949],[-61.84462,17.08674],[-61.82727,17.08265],[-61.82625,17.07959],[-61.83135,17.06837],[-61.83544,17.04286],[-61.82013,17.05918],[-61.81503,17.04796],[-61.80686,17.05612],[-61.78441,17.06224],[-61.77421,17.0602],[-61.77421,17.07143],[-61.78135,17.07449],[-61.79564,17.08367],[-61.7936,17.0949],[-61.79666,17.11633],[-61.80482,17.12347],[-61.80584,17.14388],[-61.79156,17.1449],[-61.79337,17.16494],[-61.82527,17.16877],[-61.83967,17.15986],[-61.84878,17.14948],[-61.85045,17.13764],[-61.84236,17.12442],[-61.86539,17.11782],[-61.88313,17.1105],[-61.89415,17.10053],[-61.87336,17.08955],[-61.8662,17.08686]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AG-05","iso":"AG-05","name":"Saint Mary","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.8662,17.08686],[-61.88244,17.0788],[-61.8828,17.07022],[-61.87922,17.06045],[-61.88362,17.04902],[-61.89037,17.03539],[-61.88366,17.02627],[-61.85171,17.00764],[-61.83869,17.00483],[-61.81786,17.00495],[-61.80407,17.00731],[-61.81094,17.02347],[-61.80788,17.03469],[-61.81503,17.04796],[-61.82013,17.05918],[-61.83544,17.04286],[-61.83135,17.06837],[-61.82625,17.07959],[-61.82727,17.08265],[-61.84462,17.08674],[-61.8538,17.0949],[-61.8662,17.08686]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AG-06","iso":"AG-06","name":"Saint Paul","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.80407,17.00731],[-61.7836,17.01691],[-61.77685,17.01854],[-61.76976,17.01097],[-61.75353,16.99681],[-61.73713,16.98924],[-61.72964,17.00117],[-61.73436,17.02578],[-61.734,17.03486],[-61.72623,17.03848],[-61.73339,17.06429],[-61.7487,17.0602],[-61.77421,17.0602],[-61.78441,17.06224],[-61.80686,17.05612],[-61.81503,17.04796],[-61.80788,17.03469],[-61.81094,17.02347],[-61.80407,17.00731]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AG-07","iso":"AG-07","name":"Saint Peter","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.75642,17.11416],[-61.76196,17.10816],[-61.75686,17.1],[-61.75584,17.0898],[-61.76707,17.08571],[-61.77421,17.07143],[-61.77421,17.0602],[-61.7487,17.0602],[-61.73339,17.06429],[-61.72829,17.08367],[-61.71483,17.09308],[-61.72509,17.09984],[-61.72964,17.11416],[-61.72053,17.11612],[-61.7163,17.1188],[-61.70861,17.12783],[-61.72008,17.12637],[-61.72985,17.128],[-61.73762,17.13296],[-61.74332,17.14151],[-61.75276,17.12889],[-61.75544,17.12303],[-61.75642,17.11416]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"AG-08","iso":"AG-08","name":"Saint Philip","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.72623,17.03848],[-61.70995,17.03417],[-61.69701,17.02782],[-61.6857,17.02855],[-61.67443,17.04588],[-61.67219,17.05756],[-61.67707,17.06293],[-61.68566,17.06826],[-61.69494,17.07941],[-61.68814,17.07893],[-61.67439,17.0799],[-61.66759,17.07941],[-61.67211,17.09064],[-61.67553,17.09561],[-61.68065,17.10053],[-61.6881,17.10053],[-61.70165,17.09345],[-61.71483,17.09308],[-61.72829,17.08367],[-61.73339,17.06429],[-61.72623,17.03848]]]]}},
+{"type":"Feature","properties":{"type":"city","id":3576022,"name":"Saint John’s","population":51737,"capital":true,"region":"AG-04"},"geometry":{"type":"Point","coordinates":[-61.8433,17.121]}},
+{"type":"Feature","properties":{"type":"city","id":13590582,"name":"St. Paul Parish","population":8128,"region":"AG-06"},"geometry":{"type":"Point","coordinates":[-61.7693,17.0234]}},
+{"type":"Feature","properties":{"type":"city","id":13590584,"name":"St. George Parish","population":8055,"region":"AG-03"},"geometry":{"type":"Point","coordinates":[-61.7956,17.1169]}},
+{"type":"Feature","properties":{"type":"city","id":13590586,"name":"St. Mary Parish","population":7341,"region":"AG-05"},"geometry":{"type":"Point","coordinates":[-61.8744,17.0722]}},
+{"type":"Feature","properties":{"type":"city","id":13590585,"name":"St. Peter Parish","population":5325,"region":"AG-08"},"geometry":{"type":"Point","coordinates":[-61.7122,17.0849]}},
+{"type":"Feature","properties":{"type":"city","id":13590587,"name":"St. Philip Parish","population":3347,"region":"AG-08"},"geometry":{"type":"Point","coordinates":[-61.7272,17.0543]}},
+{"type":"Feature","properties":{"type":"city","id":3576144,"name":"Liberta","population":2560,"region":"AG-06"},"geometry":{"type":"Point","coordinates":[-61.7905,17.0414]}},
+{"type":"Feature","properties":{"type":"city","id":3576397,"name":"All Saints","population":2526,"region":"AG-04"},"geometry":{"type":"Point","coordinates":[-61.793,17.0667]}},
+{"type":"Feature","properties":{"type":"city","id":3576057,"name":"Piggotts","population":1878,"region":"AG-04"},"geometry":{"type":"Point","coordinates":[-61.8,17.1167]}},
+{"type":"Feature","properties":{"type":"city","id":3575975,"name":"Swetes","population":1837,"region":"AG-06"},"geometry":{"type":"Point","coordinates":[-61.8009,17.0504]}},
+{"type":"Feature","properties":{"type":"city","id":3576361,"name":"Bolands","population":1657,"region":"AG-05"},"geometry":{"type":"Point","coordinates":[-61.8747,17.0657]}},
+{"type":"Feature","properties":{"type":"city","id":13590583,"name":"Barbuda Parish","population":1634,"region":"AG-10"},"geometry":{"type":"Point","coordinates":[-61.7765,17.624]}},
+{"type":"Feature","properties":{"type":"city","id":3576050,"name":"Potters Village","population":1433,"region":"AG-04"},"geometry":{"type":"Point","coordinates":[-61.8196,17.1134]}},
+{"type":"Feature","properties":{"type":"city","id":3576311,"name":"Codrington","population":1325,"region":"AG-10"},"geometry":{"type":"Point","coordinates":[-61.8244,17.6394]}},
+{"type":"Feature","properties":{"type":"city","id":3575940,"name":"Willikies","population":1270,"region":"AG-08"},"geometry":{"type":"Point","coordinates":[-61.7093,17.0868]}},
+{"type":"Feature","properties":{"type":"city","id":3576094,"name":"New Winthorpes","population":1266,"region":"AG-04"},"geometry":{"type":"Point","coordinates":[-61.8134,17.1457]}},
+{"type":"Feature","properties":{"type":"city","id":3576378,"name":"Bendals","population":973,"region":"AG-05"},"geometry":{"type":"Point","coordinates":[-61.836,17.0681]}},
+{"type":"Feature","properties":{"type":"city","id":3576074,"name":"Parham","population":969,"region":"AG-03"},"geometry":{"type":"Point","coordinates":[-61.7705,17.0968]}},
+{"type":"Feature","properties":{"type":"city","id":3576238,"name":"Freemans","population":860,"region":"AG-03"},"geometry":{"type":"Point","coordinates":[-61.7857,17.0792]}},
+{"type":"Feature","properties":{"type":"city","id":6695166,"name":"Jolly Harbour","population":855,"region":"AG-05"},"geometry":{"type":"Point","coordinates":[-61.8865,17.0662]}},
+{"type":"Feature","properties":{"type":"city","id":3576344,"name":"Carlisle","population":831,"region":"AG-03"},"geometry":{"type":"Point","coordinates":[-61.8036,17.1323]}},
+{"type":"Feature","properties":{"type":"city","id":3576264,"name":"English Harbour Town","population":778,"region":"AG-06"},"geometry":{"type":"Point","coordinates":[-61.7674,17.0164]}},
+{"type":"Feature","properties":{"type":"city","id":3575956,"name":"Urlings","population":738,"region":"AG-05"},"geometry":{"type":"Point","coordinates":[-61.8762,17.0269]}},
+{"type":"Feature","properties":{"type":"city","id":3576236,"name":"Freetown","population":623,"region":"AG-08"},"geometry":{"type":"Point","coordinates":[-61.7033,17.0479]}},
+{"type":"Feature","properties":{"type":"city","id":3576260,"name":"Falmouth","population":619,"region":"AG-06"},"geometry":{"type":"Point","coordinates":[-61.7814,17.0274]}},
+{"type":"Feature","properties":{"type":"city","id":3576075,"name":"Pares","population":575,"region":"AG-07"},"geometry":{"type":"Point","coordinates":[-61.7544,17.0849]}},
+{"type":"Feature","properties":{"type":"city","id":3575952,"name":"Vernons","population":564,"region":"AG-03"},"geometry":{"type":"Point","coordinates":[-61.7713,17.0919]}}
+]}

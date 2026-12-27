@@ -1,0 +1,27 @@
+{
+ "type": "FeatureCollection",
+ "name": "Curaçao",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"CUW-5151","name":"Curaçao"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-69.17174,12.37889],[-69.16381,12.36188],[-69.16198,12.34284],[-69.1643,12.30695],[-69.15954,12.29336],[-69.1481,12.28441],[-69.13439,12.27733],[-69.12267,12.26903],[-69.09191,12.21988],[-69.0786,12.20425],[-69.0629,12.19843],[-69.04361,12.19668],[-69.02721,12.19009],[-69.02025,12.16975],[-69.00744,12.14818],[-68.97777,12.12458],[-68.94473,12.10562],[-68.89342,12.09052],[-68.84118,12.05549],[-68.81481,12.04316],[-68.79475,12.04133],[-68.76985,12.04291],[-68.74865,12.04702],[-68.73973,12.05305],[-68.74523,12.06224],[-68.78075,12.0978],[-68.80403,12.11701],[-68.81184,12.12934],[-68.81481,12.1496],[-68.82079,12.16234],[-68.83528,12.17105],[-68.96129,12.20136],[-69.00402,12.22167],[-69.04076,12.25605],[-69.04996,12.27611],[-69.06041,12.32258],[-69.07152,12.34138],[-69.08959,12.35688],[-69.10778,12.36782],[-69.15062,12.38573],[-69.15624,12.39061],[-69.1612,12.39151],[-69.16613,12.38784],[-69.17174,12.37889]]]]}},
+{"type":"Feature","properties":{"type":"city","id":3513090,"name":"Willemstad","population":125000,"capital":true,"region":"CUW-5151"},"geometry":{"type":"Point","coordinates":[-68.8864,12.1225]}},
+{"type":"Feature","properties":{"type":"city","id":13308487,"name":"Bandariba","population":20838,"region":"CUW-5151"},"geometry":{"type":"Point","coordinates":[-68.8309,12.0926]}},
+{"type":"Feature","properties":{"type":"city","id":13308488,"name":"Bandabou","population":13125,"region":"CUW-5151"},"geometry":{"type":"Point","coordinates":[-69.0653,12.2718]}},
+{"type":"Feature","properties":{"type":"city","id":6692389,"name":"St. Michiel","population":5732,"region":"CUW-5151"},"geometry":{"type":"Point","coordinates":[-68.9949,12.1433]}},
+{"type":"Feature","properties":{"type":"city","id":3513264,"name":"Santa Rosa","population":5198,"region":"CUW-5151"},"geometry":{"type":"Point","coordinates":[-68.8833,12.1167]}}
+]}

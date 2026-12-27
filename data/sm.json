@@ -1,0 +1,45 @@
+{
+ "type": "FeatureCollection",
+ "name": "San Marino",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"SM-01","iso":"SM-01","name":"Acquaviva"},"geometry":{"type":"MultiPolygon","coordinates":[[[[12.385629,43.924534],[12.398176,43.925812],[12.407616,43.92824],[12.414359,43.931207],[12.418404,43.934983],[12.418134,43.940646],[12.418404,43.947389],[12.418404,43.949817],[12.421641,43.948468],[12.426495,43.951165],[12.425686,43.956829],[12.421371,43.960875],[12.41657,43.963697],[12.395654,43.948409],[12.385629,43.924534]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SM-06","iso":"SM-06","name":"Borgo Maggiore"},"geometry":{"type":"MultiPolygon","coordinates":[[[[12.41657,43.963697],[12.421371,43.960875],[12.425686,43.956829],[12.426495,43.951165],[12.421641,43.948468],[12.418404,43.949817],[12.418404,43.947389],[12.418134,43.940646],[12.423798,43.936331],[12.43135,43.933364],[12.436744,43.92797],[12.44052,43.920688],[12.44106,43.914485],[12.44969,43.914485],[12.457512,43.917451],[12.464525,43.924464],[12.466682,43.92797],[12.466412,43.930667],[12.461288,43.930667],[12.457242,43.933364],[12.448881,43.936331],[12.444836,43.940377],[12.446184,43.947119],[12.448072,43.954671],[12.444027,43.961414],[12.444296,43.967887],[12.441599,43.968966],[12.434317,43.966808],[12.427247,43.96939],[12.421389,43.967219],[12.41657,43.963697]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SM-02","iso":"SM-02","name":"Chiesanuova"},"geometry":{"type":"MultiPolygon","coordinates":[[[[12.421107,43.895174],[12.42945,43.892056],[12.441264,43.893276],[12.439172,43.89992],[12.435126,43.903966],[12.426495,43.903966],[12.42218,43.906393],[12.42218,43.90963],[12.421371,43.913136],[12.408964,43.917182],[12.399255,43.918261],[12.389964,43.917912],[12.399581,43.903218],[12.421107,43.895174]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SM-03","iso":"SM-03","name":"Domagnano"},"geometry":{"type":"MultiPolygon","coordinates":[[[[12.490737,43.965044],[12.482325,43.962223],[12.472885,43.959796],[12.464525,43.951974],[12.456703,43.960335],[12.448072,43.954671],[12.446184,43.947119],[12.444836,43.940377],[12.448881,43.936331],[12.457242,43.933364],[12.465873,43.936601],[12.470998,43.941725],[12.478819,43.941995],[12.481786,43.943613],[12.487989,43.94631],[12.491516,43.949102],[12.492392,43.956419],[12.490737,43.965044]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SM-04","iso":"SM-04","name":"Faetano"},"geometry":{"type":"MultiPolygon","coordinates":[[[[12.483091,43.929201],[12.490325,43.939159],[12.491516,43.949102],[12.487989,43.94631],[12.481786,43.943613],[12.478819,43.941995],[12.470998,43.941725],[12.465873,43.936601],[12.457242,43.933364],[12.461288,43.930667],[12.466412,43.930667],[12.466682,43.92797],[12.464525,43.924464],[12.468031,43.922576],[12.471807,43.923655],[12.478026,43.923216],[12.479576,43.9258],[12.48216,43.927919],[12.483091,43.929201]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SM-05","iso":"SM-05","name":"Fiorentino"},"geometry":{"type":"MultiPolygon","coordinates":[[[[12.441264,43.893276],[12.460456,43.895259],[12.464397,43.900073],[12.463176,43.907202],[12.463985,43.913406],[12.465064,43.917182],[12.467491,43.920148],[12.468031,43.922576],[12.464525,43.924464],[12.457512,43.917451],[12.44969,43.914485],[12.44106,43.914485],[12.439442,43.908012],[12.435126,43.903966],[12.439172,43.89992],[12.441264,43.893276]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SM-08","iso":"SM-08","name":"Montegiardino"},"geometry":{"type":"MultiPolygon","coordinates":[[[[12.464397,43.900073],[12.478287,43.917038],[12.477494,43.920051],[12.478026,43.923216],[12.471807,43.923655],[12.468031,43.922576],[12.467491,43.920148],[12.465064,43.917182],[12.463985,43.913406],[12.463176,43.907202],[12.464397,43.900073]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SM-07","iso":"SM-07","name":"San Marino"},"geometry":{"type":"MultiPolygon","coordinates":[[[[12.385629,43.924534],[12.389964,43.917912],[12.399255,43.918261],[12.408964,43.917182],[12.421371,43.913136],[12.42218,43.90963],[12.42218,43.906393],[12.426495,43.903966],[12.435126,43.903966],[12.439442,43.908012],[12.44106,43.914485],[12.44052,43.920688],[12.436744,43.92797],[12.43135,43.933364],[12.423798,43.936331],[12.418134,43.940646],[12.418404,43.934983],[12.414359,43.931207],[12.407616,43.92824],[12.398176,43.925812],[12.385629,43.924534]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SM-09","iso":"SM-09","name":"Serravalle"},"geometry":{"type":"MultiPolygon","coordinates":[[[[12.448072,43.954671],[12.456703,43.960335],[12.464525,43.951974],[12.472885,43.959796],[12.482325,43.962223],[12.490737,43.965044],[12.489188,43.97311],[12.48216,43.982567],[12.453325,43.979053],[12.427247,43.96939],[12.434317,43.966808],[12.441599,43.968966],[12.444296,43.967887],[12.444027,43.961414],[12.448072,43.954671]]]]}},
+{"type":"Feature","properties":{"type":"city","id":3166645,"name":"Serravalle","population":9258,"region":"SM-09"},"geometry":{"type":"Point","coordinates":[12.4817,43.969]}},
+{"type":"Feature","properties":{"type":"city","id":3177564,"name":"Dogana","population":7000,"region":"SM-09"},"geometry":{"type":"Point","coordinates":[12.4905,43.9803]}},
+{"type":"Feature","properties":{"type":"city","id":8199071,"name":"Valdragone","population":6983,"region":"SM-03"},"geometry":{"type":"Point","coordinates":[12.4562,43.9402]}},
+{"type":"Feature","properties":{"type":"city","id":3181793,"name":"Borgo Maggiore","population":6424,"region":"SM-03"},"geometry":{"type":"Point","coordinates":[12.4474,43.9419]}},
+{"type":"Feature","properties":{"type":"city","id":3168070,"name":"San Marino","population":4500,"capital":true,"region":"SM-06"},"geometry":{"type":"Point","coordinates":[12.4464,43.9367]}},
+{"type":"Feature","properties":{"type":"city","id":3177542,"name":"Domagnano","population":3161,"region":"SM-03"},"geometry":{"type":"Point","coordinates":[12.4683,43.9496]}},
+{"type":"Feature","properties":{"type":"city","id":3176966,"name":"Fiorentino","population":2510,"region":"SM-05"},"geometry":{"type":"Point","coordinates":[12.4574,43.91]}},
+{"type":"Feature","properties":{"type":"city","id":8199067,"name":"Cailungo","population":2076,"region":"SM-03"},"geometry":{"type":"Point","coordinates":[12.4536,43.9519]}},
+{"type":"Feature","properties":{"type":"city","id":7302190,"name":"Murata","population":1580,"region":"SM-06"},"geometry":{"type":"Point","coordinates":[12.4515,43.9201]}},
+{"type":"Feature","properties":{"type":"city","id":3183500,"name":"Acquaviva","population":1530,"region":"SM-06"},"geometry":{"type":"Point","coordinates":[12.4185,43.9459]}},
+{"type":"Feature","properties":{"type":"city","id":3177299,"name":"Faetano","population":1177,"region":"SM-04"},"geometry":{"type":"Point","coordinates":[12.498,43.9283]}},
+{"type":"Feature","properties":{"type":"city","id":3177260,"name":"Falciano","population":1000,"region":"SM-09"},"geometry":{"type":"Point","coordinates":[12.5,43.9833]}},
+{"type":"Feature","properties":{"type":"city","id":3170472,"name":"Poggio di Chiesanuova","population":951,"region":"SM-02"},"geometry":{"type":"Point","coordinates":[12.4214,43.9045]}},
+{"type":"Feature","properties":{"type":"city","id":3172906,"name":"Monte Giardino","population":910,"region":"SM-08"},"geometry":{"type":"Point","coordinates":[12.482,43.9088]}},
+{"type":"Feature","properties":{"type":"city","id":6941147,"name":"Fiorina","population":889,"region":"SM-03"},"geometry":{"type":"Point","coordinates":[12.4769,43.958]}}
+]}

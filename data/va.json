@@ -1,0 +1,23 @@
+{
+ "type": "FeatureCollection",
+ "name": "Vatican City",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"VAT+00?","name":"Vatican City","local":"Vatican"},"geometry":{"type":"MultiPolygon","coordinates":[[[[12.452714,41.903016],[12.453137,41.902752],[12.454035,41.902752],[12.453983,41.903862],[12.453031,41.903915],[12.452767,41.903439],[12.452714,41.903016]]]]}},
+{"type":"Feature","properties":{"type":"city","id":6691831,"name":"Vatican City","population":829,"capital":true,"region":"VAT+00?"},"geometry":{"type":"Point","coordinates":[12.4541,41.9027]}}
+]}

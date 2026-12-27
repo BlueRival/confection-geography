@@ -1,0 +1,27 @@
+{
+ "type": "FeatureCollection",
+ "name": "Aruba",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"ABW-5150","name":"Aruba"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-70.06241,12.54682],[-70.05809,12.53718],[-70.04809,12.53116],[-70.02766,12.52294],[-69.95857,12.4632],[-69.92467,12.44721],[-69.92467,12.44037],[-69.94514,12.44037],[-69.93053,12.42597],[-69.9088,12.41779],[-69.88809,12.41767],[-69.87682,12.4274],[-69.8802,12.45356],[-69.91576,12.49702],[-69.92467,12.51923],[-69.93639,12.53172],[-69.99694,12.57758],[-70.00715,12.58552],[-70.04874,12.63215],[-70.06111,12.62539],[-70.05964,12.61424],[-70.05264,12.6],[-70.04874,12.58373],[-70.0511,12.57404],[-70.06037,12.55695],[-70.06241,12.54682]]]]}},
+{"type":"Feature","properties":{"type":"city","id":3577154,"name":"Oranjestad","population":29998,"capital":true,"region":"ABW-5150"},"geometry":{"type":"Point","coordinates":[-70.027,12.524]}},
+{"type":"Feature","properties":{"type":"city","id":3577159,"name":"Noord","population":24193,"region":"ABW-5150"},"geometry":{"type":"Point","coordinates":[-70.032,12.566]}},
+{"type":"Feature","properties":{"type":"city","id":3577072,"name":"Tanki Leendert","population":21500,"region":"ABW-5150"},"geometry":{"type":"Point","coordinates":[-70.02,12.5391]}},
+{"type":"Feature","properties":{"type":"city","id":3577102,"name":"Santa Cruz","population":15236,"region":"ABW-5150"},"geometry":{"type":"Point","coordinates":[-69.9809,12.5095]}},
+{"type":"Feature","properties":{"type":"city","id":3577089,"name":"San Nicolas","population":14175,"region":"ABW-5150"},"geometry":{"type":"Point","coordinates":[-69.9071,12.4362]}}
+]}

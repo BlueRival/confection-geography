@@ -1,0 +1,26 @@
+name: Wrong or missing data
+description: A border, name, place or file is wrong, or a file cannot be read.
+type: Bug
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File
+      description: The file, and the id of the entry in it.
+      placeholder: data/ke.json, KE-30
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: What the file says, and what it should say.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A public source that shows the right data, and its license.
+    validations:
+      required: true

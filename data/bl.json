@@ -1,0 +1,23 @@
+{
+ "type": "FeatureCollection",
+ "name": "Saint Barthélemy",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"BLM-5113","name":"Saint Barthélemy"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-62.86734,17.920396],[-62.861318,17.905422],[-62.850942,17.890448],[-62.838857,17.881985],[-62.823842,17.883246],[-62.810129,17.892279],[-62.79894,17.904486],[-62.791656,17.915473],[-62.857411,17.925035],[-62.866119,17.929145],[-62.86734,17.920396]]]]}},
+{"type":"Feature","properties":{"type":"city","id":3579132,"name":"Gustavia","population":5988,"capital":true,"region":"BLM-5113"},"geometry":{"type":"Point","coordinates":[-62.851,17.895]}}
+]}

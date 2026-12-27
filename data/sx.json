@@ -1,0 +1,28 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sint Maarten",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"NL-SX","iso":"NL-SX","name":"Sint Maarten"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-63.107004,18.06212],[-63.107004,18.059475],[-63.118886,18.0515],[-63.112172,18.043036],[-63.097646,18.035956],[-63.030629,18.01911],[-63.017569,18.033391],[-63.085886,18.058511],[-63.107004,18.06212]]]]}},
+{"type":"Feature","properties":{"type":"city","id":3513794,"name":"Cul de Sac","population":8467,"region":"NL-SX"},"geometry":{"type":"Point","coordinates":[-63.0651,18.0485]}},
+{"type":"Feature","properties":{"type":"city","id":3513522,"name":"Lower Prince’s Quarter","population":8000,"region":"NL-SX"},"geometry":{"type":"Point","coordinates":[-63.0379,18.0499]}},
+{"type":"Feature","properties":{"type":"city","id":6985411,"name":"Koolbaai","population":6000,"region":"NL-SX"},"geometry":{"type":"Point","coordinates":[-63.084,18.0405]}},
+{"type":"Feature","properties":{"type":"city","id":10793920,"name":"Little Bay","population":5581,"region":"NL-SX"},"geometry":{"type":"Point","coordinates":[-63.0646,18.0264]}},
+{"type":"Feature","properties":{"type":"city","id":3513144,"name":"Upper Prince’s Quarter","population":4020,"region":"NL-SX"},"geometry":{"type":"Point","coordinates":[-63.0307,18.0328]}},
+{"type":"Feature","properties":{"type":"city","id":3513392,"name":"Philipsburg","population":1400,"capital":true,"region":"NL-SX"},"geometry":{"type":"Point","coordinates":[-63.0458,18.026]}}
+]}

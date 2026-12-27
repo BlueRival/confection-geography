@@ -1,0 +1,47 @@
+{
+ "type": "FeatureCollection",
+ "name": "Saint Vincent and the Grenadines",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"VC-01","iso":"VC-01","name":"Charlotte","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.17126,13.37995],[-61.17132,13.35927],[-61.16148,13.35533],[-61.16083,13.34222],[-61.16935,13.34091],[-61.17263,13.32255],[-61.17066,13.2924],[-61.17197,13.27339],[-61.17459,13.26028],[-61.18771,13.2629],[-61.19492,13.24913],[-61.19885,13.2393],[-61.20016,13.22291],[-61.19277,13.21669],[-61.18771,13.21242],[-61.17459,13.20324],[-61.1628,13.20521],[-61.14772,13.20259],[-61.13554,13.19785],[-61.12442,13.24698],[-61.12393,13.30825],[-61.13378,13.35277],[-61.14005,13.36738],[-61.14403,13.37409],[-61.15123,13.37678],[-61.17126,13.37995]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"VC-06","iso":"VC-06","name":"Grenadines","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.27721,12.98847],[-61.26561,12.98871],[-61.25548,12.98672],[-61.24755,12.98212],[-61.24242,12.9748],[-61.23497,12.98225],[-61.24242,12.98225],[-61.22643,12.99315],[-61.20832,13.02326],[-61.194,13.03685],[-61.19823,13.04023],[-61.20149,13.05117],[-61.21312,13.04181],[-61.24096,13.02424],[-61.24926,13.01634],[-61.24621,13.01122],[-61.23957,13.00385],[-61.23961,12.99579],[-61.26232,12.99136],[-61.27721,12.99592],[-61.27721,12.98847]]],[[[-61.3531,12.69648],[-61.34411,12.69306],[-61.33389,12.69359],[-61.32836,12.69945],[-61.32551,12.7082],[-61.31969,12.71393],[-61.31436,12.72089],[-61.31631,12.73005],[-61.31941,12.73379],[-61.32632,12.73314],[-61.33536,12.7272],[-61.33585,12.71743],[-61.33397,12.70856],[-61.33926,12.70197],[-61.35066,12.69953],[-61.3531,12.69648]]],[[[-61.45983,12.59146],[-61.45592,12.58609],[-61.44323,12.58515],[-61.43273,12.58784],[-61.42663,12.59186],[-61.42935,12.60049],[-61.4414,12.6079],[-61.44831,12.60993],[-61.45556,12.60708],[-61.45678,12.60444],[-61.45466,12.60078],[-61.45568,12.59658],[-61.45983,12.59146]]],[[[-61.19176,12.86823],[-61.19083,12.85586],[-61.18761,12.85639],[-61.18358,12.86201],[-61.17496,12.88178],[-61.18318,12.88349],[-61.19176,12.86823]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"VC-02","iso":"VC-02","name":"Saint Andrew","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.27135,13.18651],[-61.2379,13.16337],[-61.22114,13.1803],[-61.19885,13.20455],[-61.19277,13.21669],[-61.20016,13.22291],[-61.19885,13.2393],[-61.21196,13.23733],[-61.21983,13.23405],[-61.23818,13.21439],[-61.25851,13.19996],[-61.27135,13.18651]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"VC-03","iso":"VC-03","name":"Saint David","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.26839,13.26591],[-61.24998,13.26028],[-61.2279,13.25533],[-61.21458,13.26421],[-61.20082,13.27601],[-61.18771,13.2629],[-61.17459,13.26028],[-61.17197,13.27339],[-61.17066,13.2924],[-61.17263,13.32255],[-61.16935,13.34091],[-61.16083,13.34222],[-61.16148,13.35533],[-61.17132,13.35927],[-61.17126,13.37995],[-61.17638,13.38076],[-61.18712,13.38044],[-61.19913,13.37702],[-61.21203,13.36888],[-61.22496,13.34577],[-61.23184,13.31696],[-61.2434,13.29438],[-61.27038,13.29011],[-61.26553,13.28022],[-61.26293,13.27643],[-61.26839,13.26591]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"VC-04","iso":"VC-04","name":"Saint George","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.2379,13.16337],[-61.21019,13.14419],[-61.18521,13.13251],[-61.16735,13.14606],[-61.13801,13.18692],[-61.13554,13.19785],[-61.14772,13.20259],[-61.1628,13.20521],[-61.17459,13.20324],[-61.18771,13.21242],[-61.19277,13.21669],[-61.19885,13.20455],[-61.22114,13.1803],[-61.2379,13.16337]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"VC-05","iso":"VC-05","name":"Saint Patrick","kind":"Parish"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-61.27135,13.18651],[-61.25851,13.19996],[-61.23818,13.21439],[-61.21983,13.23405],[-61.21196,13.23733],[-61.19885,13.2393],[-61.19492,13.24913],[-61.18771,13.2629],[-61.20082,13.27601],[-61.21458,13.26421],[-61.2279,13.25533],[-61.24998,13.26028],[-61.26839,13.26591],[-61.27668,13.24991],[-61.27937,13.21589],[-61.27135,13.18651]]]]}},
+{"type":"Feature","properties":{"type":"city","id":3577887,"name":"Kingstown","population":24518,"capital":true,"region":"VC-02"},"geometry":{"type":"Point","coordinates":[-61.2274,13.1553]}},
+{"type":"Feature","properties":{"type":"city","id":3748746,"name":"Calliaqua","population":24205,"region":"VC-04"},"geometry":{"type":"Point","coordinates":[-61.1918,13.1287]}},
+{"type":"Feature","properties":{"type":"city","id":13526719,"name":"Diamond","population":1971,"region":"VC-04"},"geometry":{"type":"Point","coordinates":[-61.168,13.1408]}},
+{"type":"Feature","properties":{"type":"city","id":3748724,"name":"Redemption","population":1875,"region":"VC-04"},"geometry":{"type":"Point","coordinates":[-61.2294,13.1644]}},
+{"type":"Feature","properties":{"type":"city","id":3577900,"name":"Georgetown","population":1680,"region":"VC-01"},"geometry":{"type":"Point","coordinates":[-61.1185,13.2805]}},
+{"type":"Feature","properties":{"type":"city","id":3577869,"name":"New Montrose","population":1598,"region":"VC-04"},"geometry":{"type":"Point","coordinates":[-61.2314,13.1634]}},
+{"type":"Feature","properties":{"type":"city","id":3577893,"name":"Greiggs","population":1476,"region":"VC-01"},"geometry":{"type":"Point","coordinates":[-61.1628,13.2113]}},
+{"type":"Feature","properties":{"type":"city","id":3577944,"name":"Byera Village","population":1365,"region":"VC-01"},"geometry":{"type":"Point","coordinates":[-61.1195,13.2564]}},
+{"type":"Feature","properties":{"type":"city","id":3577839,"name":"Questelles","population":1163,"region":"VC-02"},"geometry":{"type":"Point","coordinates":[-61.2489,13.1762]}},
+{"type":"Feature","properties":{"type":"city","id":12535728,"name":"Petit Bordel","population":1084,"region":"VC-03"},"geometry":{"type":"Point","coordinates":[-61.2446,13.2871]}},
+{"type":"Feature","properties":{"type":"city","id":13526721,"name":"Friendly Village","population":1074,"region":"VC-01"},"geometry":{"type":"Point","coordinates":[-61.1282,13.2282]}},
+{"type":"Feature","properties":{"type":"city","id":3577855,"name":"Peruvian Vale","population":1060,"region":"VC-04"},"geometry":{"type":"Point","coordinates":[-61.1436,13.1771]}},
+{"type":"Feature","properties":{"type":"city","id":3577962,"name":"Barrouallie","population":1000,"region":"VC-05"},"geometry":{"type":"Point","coordinates":[-61.2728,13.2368]}},
+{"type":"Feature","properties":{"type":"city","id":3577826,"name":"Rosehall","population":954,"region":"VC-03"},"geometry":{"type":"Point","coordinates":[-61.2423,13.2726]}},
+{"type":"Feature","properties":{"type":"city","id":3577844,"name":"Port Elizabeth","population":839,"region":"VC-06"},"geometry":{"type":"Point","coordinates":[-61.2355,13.011]}},
+{"type":"Feature","properties":{"type":"city","id":3577933,"name":"Chateaubelair","population":735,"region":"VC-03"},"geometry":{"type":"Point","coordinates":[-61.2404,13.2907]}},
+{"type":"Feature","properties":{"type":"city","id":3748719,"name":"Edinboro","population":690,"region":"VC-02"},"geometry":{"type":"Point","coordinates":[-61.2364,13.1598]}},
+{"type":"Feature","properties":{"type":"city","id":3577792,"name":"Vermont","population":635,"region":"VC-02"},"geometry":{"type":"Point","coordinates":[-61.2247,13.2042]}},
+{"type":"Feature","properties":{"type":"city","id":3577911,"name":"Dovers","population":525,"region":"VC-06"},"geometry":{"type":"Point","coordinates":[-61.1852,12.8919]}},
+{"type":"Feature","properties":{"type":"city","id":3577879,"name":"Layou","population":140,"region":"VC-05"},"geometry":{"type":"Point","coordinates":[-61.2701,13.2018]}}
+]}

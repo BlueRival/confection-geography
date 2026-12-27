@@ -1,0 +1,24 @@
+{
+ "type": "FeatureCollection",
+ "name": "Gibraltar",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"GIB+00?","name":"Gibraltar"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-5.358387,36.141109],[-5.35025,36.119289],[-5.34203,36.1105],[-5.33906,36.123847],[-5.339915,36.129828],[-5.338773,36.14112],[-5.358387,36.141109]]]]}},
+{"type":"Feature","properties":{"type":"city","id":2411585,"name":"Gibraltar","population":26544,"capital":true,"region":"GIB+00?"},"geometry":{"type":"Point","coordinates":[-5.3526,36.1447]}},
+{"type":"Feature","properties":{"type":"city","id":2411619,"name":"Catalan Bay","population":526,"region":"GIB+00?"},"geometry":{"type":"Point","coordinates":[-5.3416,36.1396]}}
+]}

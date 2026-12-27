@@ -1,0 +1,68 @@
+{
+ "type": "FeatureCollection",
+ "name": "Palestine",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"PS-GZZ","iso":"PS-GZZ","name":"Gaza","local":"Gaza Strip"},"geometry":{"type":"MultiPolygon","coordinates":[[[[34.24835,31.21145],[34.2644,31.22419],[34.31587,31.2569],[34.3509,31.28925],[34.3538,31.30636],[34.34553,31.34072],[34.34584,31.35772],[34.36734,31.39281],[34.48041,31.48562],[34.4957,31.49441],[34.52826,31.52014],[34.55603,31.53983],[34.52013,31.55833],[34.4812,31.58314],[34.47877,31.57827],[34.44337,31.53457],[34.36818,31.46817],[34.3484,31.43765],[34.30161,31.4077],[34.28142,31.3767],[34.23666,31.34235],[34.22267,31.32665],[34.20027,31.31427],[34.22461,31.27572],[34.24835,31.21145]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"PS-WBK","iso":"PS-WBK","name":"West Bank"},"geometry":{"type":"MultiPolygon","coordinates":[[[[35.21036,32.54187],[35.20863,32.54264],[35.19075,32.54171],[35.1768,32.53269],[35.15168,32.50791],[35.12068,32.49133],[35.0907,32.47923],[35.06435,32.46314],[35.04471,32.43412],[35.03273,32.3822],[35.0288,32.36516],[35.02156,32.34459],[35.01784,32.34221],[35.00451,32.33805],[35.00068,32.33573],[34.99655,32.32304],[34.99304,32.29157],[34.98994,32.27847],[35.00244,32.27514],[35.00937,32.26764],[35.01112,32.2571],[35.00761,32.24439],[35.00027,32.23201],[34.96141,32.20158],[34.95822,32.18645],[34.96268,32.17346],[34.97704,32.14999],[34.98694,32.12399],[34.98422,32.08958],[35.00724,32.02077],[34.99677,32.0111],[34.99883,31.9939],[34.99784,31.97878],[34.98669,31.96723],[35.00122,31.94962],[35.00773,31.94492],[35.00378,31.93921],[35.00542,31.93377],[35.01635,31.92659],[35.0299,31.92443],[35.03901,31.90864],[35.03432,31.86111],[35.03011,31.85701],[35.00657,31.85606],[34.99854,31.85384],[34.98976,31.84558],[34.97874,31.83733],[34.97743,31.83337],[34.98031,31.83132],[35.00155,31.8285],[35.01294,31.82934],[35.02749,31.83273],[35.04562,31.84827],[35.05602,31.85332],[35.06444,31.85458],[35.07632,31.85416],[35.08809,31.84813],[35.09759,31.83127],[35.11247,31.82396],[35.12139,31.82484],[35.13696,31.81429],[35.17392,31.80755],[35.18617,31.80874],[35.18577,31.81412],[35.18223,31.81992],[35.18359,31.82512],[35.18993,31.82666],[35.19664,31.82644],[35.21327,31.81876],[35.21576,31.82011],[35.21613,31.83915],[35.21296,31.85339],[35.20933,31.8634],[35.2048,31.8711],[35.20526,31.87725],[35.21205,31.88149],[35.22202,31.87918],[35.22655,31.86725],[35.22565,31.85724],[35.22746,31.85031],[35.23335,31.84261],[35.24477,31.84514],[35.24998,31.84437],[35.25723,31.83859],[35.25157,31.83128],[35.25361,31.82935],[35.26018,31.82877],[35.26494,31.82627],[35.25587,31.81222],[35.25995,31.79257],[35.2629,31.78968],[35.25814,31.78371],[35.2527,31.76965],[35.25315,31.76252],[35.25972,31.75693],[35.26281,31.74863],[35.25812,31.74242],[35.25247,31.73805],[35.24921,31.72357],[35.24432,31.71936],[35.24242,31.71085],[35.23797,31.70933],[35.2314,31.71261],[35.228,31.71743],[35.22415,31.71916],[35.21939,31.71512],[35.20526,31.72319],[35.17942,31.7201],[35.16673,31.73205],[35.15436,31.73343],[35.14895,31.73735],[35.12574,31.7331],[35.11423,31.71768],[35.05923,31.6768],[34.97361,31.63037],[34.95531,31.61187],[34.95318,31.60832],[34.93733,31.582],[34.93288,31.55492],[34.93247,31.52697],[34.92679,31.49441],[34.88173,31.42987],[34.86715,31.39643],[34.87883,31.36284],[34.90095,31.34848],[34.92741,31.34491],[34.9549,31.34863],[34.98032,31.35618],[35.04017,31.3632],[35.16491,31.36227],[35.22331,31.38103],[35.33234,31.4588],[35.39012,31.48707],[35.45813,31.49193],[35.45916,31.49188],[35.46422,31.56856],[35.48014,31.64112],[35.50248,31.68536],[35.52758,31.73507],[35.55941,31.76535],[35.53833,31.8193],[35.53833,31.82674],[35.54908,31.8392],[35.52468,31.91924],[35.52747,31.92735],[35.53368,31.9303],[35.5406,31.93201],[35.54515,31.93661],[35.54587,31.94456],[35.53998,31.95562],[35.53833,31.96394],[35.53771,31.97758],[35.53554,31.98823],[35.52468,32.01169],[35.52282,32.05784],[35.5283,32.0751],[35.54515,32.08683],[35.53461,32.09923],[35.53523,32.11081],[35.55197,32.1352],[35.5467,32.1416],[35.5467,32.14703],[35.55125,32.15153],[35.55941,32.15509],[35.55941,32.16253],[35.55517,32.17439],[35.55956,32.19037],[35.57254,32.23759],[35.55941,32.23759],[35.56106,32.24315],[35.56375,32.24682],[35.57254,32.25191],[35.56458,32.26359],[35.56086,32.28263],[35.56117,32.3017],[35.56561,32.31335],[35.55652,32.32821],[35.55734,32.35821],[35.55197,32.36795],[35.55197,32.37482],[35.55941,32.37482],[35.55941,32.36795],[35.56561,32.36795],[35.56396,32.37704],[35.56096,32.38472],[35.45668,32.40761],[35.4328,32.40826],[35.40686,32.41479],[35.40138,32.44001],[35.4018,32.47096],[35.39291,32.49448],[35.36314,32.51011],[35.33338,32.51308],[35.27044,32.51047],[35.25225,32.51595],[35.22372,32.5359],[35.21036,32.54187]]]]}},
+{"type":"Feature","properties":{"type":"city","id":281133,"name":"Gaza","population":410000,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.4667,31.5016]}},
+{"type":"Feature","properties":{"type":"city","id":281124,"name":"Khān Yūnis","population":173183,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.3063,31.3402]}},
+{"type":"Feature","properties":{"type":"city","id":281129,"name":"Jabālyā","population":168568,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.4835,31.5272]}},
+{"type":"Feature","properties":{"type":"city","id":285066,"name":"Hebron","population":160470,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.0938,31.5294]}},
+{"type":"Feature","properties":{"type":"city","id":282615,"name":"Nablus","population":130326,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2544,32.2211]}},
+{"type":"Feature","properties":{"type":"city","id":281102,"name":"Rafaḩ","population":126305,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.2436,31.2972]}},
+{"type":"Feature","properties":{"type":"city","id":281141,"name":"Dayr al Balaḩ","population":59504,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.3493,31.4183]}},
+{"type":"Feature","properties":{"type":"city","id":281145,"name":"Bayt Lāhyā","population":56919,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.4951,31.5464]}},
+{"type":"Feature","properties":{"type":"city","id":284375,"name":"Battir","population":56746,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.1167,31.7]}},
+{"type":"Feature","properties":{"type":"city","id":281577,"name":"Ţūlkarm","population":44169,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.0269,32.3116]}},
+{"type":"Feature","properties":{"type":"city","id":282239,"name":"Ramallah","population":43880,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2042,31.8996]}},
+{"type":"Feature","properties":{"type":"city","id":282457,"name":"Qalqīlyah","population":43212,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[34.9706,32.1897]}},
+{"type":"Feature","properties":{"type":"city","id":281292,"name":"Yaţţā","population":41425,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.0944,31.4459]}},
+{"type":"Feature","properties":{"type":"city","id":282993,"name":"Ma‘ale Adummim","population":38193,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2987,31.7774]}},
+{"type":"Feature","properties":{"type":"city","id":285108,"name":"Al Bīrah","population":38192,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2165,31.91]}},
+{"type":"Feature","properties":{"type":"city","id":281146,"name":"Bayt Ḩānūn","population":37392,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.5358,31.5353]}},
+{"type":"Feature","properties":{"type":"city","id":281109,"name":"An Nuşayrāt","population":36123,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.3925,31.4486]}},
+{"type":"Feature","properties":{"type":"city","id":281818,"name":"Shu‘fāţ","population":35000,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2274,31.8165]}},
+{"type":"Feature","properties":{"type":"city","id":281161,"name":"Al Burayj","population":34951,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.4031,31.4394]}},
+{"type":"Feature","properties":{"type":"city","id":283506,"name":"Janīn","population":34730,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.3009,32.4594]}},
+{"type":"Feature","properties":{"type":"city","id":281148,"name":"Banī Suhaylā","population":31272,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.3234,31.3434]}},
+{"type":"Feature","properties":{"type":"city","id":284315,"name":"Bethlehem","population":29019,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2038,31.7049]}},
+{"type":"Feature","properties":{"type":"city","id":284486,"name":"Az̧ Z̧āhirīyah","population":27616,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[34.9733,31.4097]}},
+{"type":"Feature","properties":{"type":"city","id":284335,"name":"Bayt Ḩanīnā","population":27000,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2254,31.83]}},
+{"type":"Feature","properties":{"type":"city","id":284572,"name":"‘Aţārūt","population":25595,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2167,31.8667]}},
+{"type":"Feature","properties":{"type":"city","id":281715,"name":"Surif City","population":25242,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.0644,31.6508]}},
+{"type":"Feature","properties":{"type":"city","id":284890,"name":"Ar Rām wa Ḑāḩiyat al Barīd","population":24838,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2342,31.8495]}},
+{"type":"Feature","properties":{"type":"city","id":283806,"name":"Ḩalḩūl","population":21076,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.1018,31.5803]}},
+{"type":"Feature","properties":{"type":"city","id":284011,"name":"Dūrā","population":20835,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.0293,31.5078]}},
+{"type":"Feature","properties":{"type":"city","id":284431,"name":"Banī Na‘īm","population":19783,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.1642,31.5159]}},
+{"type":"Feature","properties":{"type":"city","id":284899,"name":"Jericho","population":19783,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.45,31.8667]}},
+{"type":"Feature","properties":{"type":"city","id":6967865,"name":"Al Qarārah","population":19500,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.3409,31.3739]}},
+{"type":"Feature","properties":{"type":"city","id":284583,"name":"As Samū‘","population":19355,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.0661,31.3967]}},
+{"type":"Feature","properties":{"type":"city","id":282476,"name":"Qabāţīyah","population":19127,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2809,32.4104]}},
+{"type":"Feature","properties":{"type":"city","id":283621,"name":"Idhnā","population":18727,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[34.9744,31.5587]}},
+{"type":"Feature","properties":{"type":"city","id":281165,"name":"‘Abasān al Kabīrah","population":18163,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.34,31.3191]}},
+{"type":"Feature","properties":{"type":"city","id":281793,"name":"Sa‘īr","population":17775,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.1402,31.5785]}},
+{"type":"Feature","properties":{"type":"city","id":285111,"name":"Al ‘Ayzarīyah","population":17455,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2692,31.7708]}},
+{"type":"Feature","properties":{"type":"city","id":284446,"name":"Balāţah","population":17146,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2856,32.2121]}},
+{"type":"Feature","properties":{"type":"city","id":6967990,"name":"Az Zuwāydah","population":16688,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.3805,31.4395]}},
+{"type":"Feature","properties":{"type":"city","id":284324,"name":"Bayt Jālā","population":16183,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.1879,31.7155]}},
+{"type":"Feature","properties":{"type":"city","id":284999,"name":"Al Yāmūn","population":16164,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2301,32.4856]}},
+{"type":"Feature","properties":{"type":"city","id":281581,"name":"Ţūbās","population":15591,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.3699,32.3209]}},
+{"type":"Feature","properties":{"type":"city","id":281717,"name":"Şūr Bāhir","population":15000,"region":"PS-WBK"},"geometry":{"type":"Point","coordinates":[35.2334,31.7368]}},
+{"type":"Feature","properties":{"type":"city","id":7870523,"name":"Shokat as-Sufi","population":15000,"region":"PS-GZZ"},"geometry":{"type":"Point","coordinates":[34.2824,31.2586]}}
+]}

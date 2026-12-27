@@ -1,0 +1,68 @@
+{
+ "type": "FeatureCollection",
+ "name": "Seychelles",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "note": "These may not be the present regions: the source has 26, and GeoNames lists 28 at the first level.",
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"SC-02","iso":"SC-02","name":"Anse Boileau"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.478,-4.7064],[55.4916,-4.7364],[55.505,-4.7391],[55.5079,-4.7198],[55.5002,-4.6796],[55.4952,-4.6778],[55.478,-4.7064]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-03","iso":"SC-03","name":"Anse Etoile"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4599,-4.5985],[55.4672,-4.5834],[55.4639,-4.5714],[55.4469,-4.5742],[55.4407,-4.587],[55.4407,-4.6045],[55.4599,-4.5985]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-05","iso":"SC-05","name":"Anse Royale"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.5257,-4.7701],[55.5169,-4.7504],[55.5197,-4.7392],[55.5281,-4.7368],[55.5079,-4.7198],[55.505,-4.7391],[55.5097,-4.7713],[55.5257,-4.7701]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-01","iso":"SC-01","name":"Anse-aux-Pins","local":"Anse aux Pins"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.5263,-4.6891],[55.5286,-4.6802],[55.5063,-4.6774],[55.504,-4.6809],[55.5263,-4.6891]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-04","iso":"SC-04","name":"Au Cap"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.5263,-4.6891],[55.504,-4.6809],[55.5002,-4.6796],[55.5079,-4.7198],[55.5281,-4.7368],[55.5215,-4.7078],[55.5263,-4.6891]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-06","iso":"SC-06","name":"Baie Lazare"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4916,-4.7364],[55.4682,-4.7415],[55.4635,-4.7598],[55.4869,-4.7621],[55.4932,-4.7766],[55.5101,-4.7775],[55.5097,-4.7713],[55.505,-4.7391],[55.4916,-4.7364]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-07","iso":"SC-07","name":"Baie Sainte Anne"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.6828,-4.2944],[55.768,-4.3503],[55.7709,-4.3313],[55.787,-4.3306],[55.7772,-4.3185],[55.7545,-4.3211],[55.7044,-4.2902],[55.6828,-4.2944]]],[[[55.7121,-4.2804],[55.7329,-4.2925],[55.7322,-4.2832],[55.743,-4.2783],[55.7121,-4.2804]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-08","iso":"SC-08","name":"Beau Vallon"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4144,-4.6128],[55.4258,-4.6129],[55.4315,-4.6238],[55.4385,-4.6151],[55.4407,-4.6045],[55.4407,-4.587],[55.4327,-4.5869],[55.4144,-4.6128]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-09","iso":"SC-09","name":"Bel Air"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4588,-4.6181],[55.4473,-4.6208],[55.435,-4.6304],[55.4451,-4.6506],[55.4592,-4.6576],[55.4645,-4.6471],[55.4552,-4.6322],[55.4605,-4.6256],[55.4588,-4.6181]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-10","iso":"SC-10","name":"Bel Ombre"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.3805,-4.6272],[55.4087,-4.6414],[55.4315,-4.6238],[55.4258,-4.6129],[55.4144,-4.6128],[55.3805,-4.6272]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-11","iso":"SC-11","name":"Cascade"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.492,-4.6514],[55.4895,-4.6585],[55.4827,-4.6623],[55.4952,-4.6778],[55.5002,-4.6796],[55.504,-4.6809],[55.5063,-4.6774],[55.5136,-4.6662],[55.492,-4.6514]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SYC-5197","name":"Coralline Seychelles","local":"Outer Islands"},"geometry":{"type":"MultiPolygon","coordinates":[[[[46.2074,-9.3855],[46.2344,-9.4523],[46.2998,-9.4493],[46.3807,-9.4246],[46.4546,-9.4264],[46.5252,-9.3813],[46.4955,-9.3576],[46.4478,-9.3377],[46.4528,-9.3624],[46.4688,-9.3855],[46.4478,-9.3781],[46.4408,-9.3855],[46.4346,-9.3781],[46.396,-9.3984],[46.3516,-9.4059],[46.3205,-9.4238],[46.2741,-9.4264],[46.2305,-9.4137],[46.2074,-9.3855]]],[[[46.2761,-9.3393],[46.2839,-9.3513],[46.3184,-9.3508],[46.3311,-9.3439],[46.3794,-9.357],[46.4107,-9.3533],[46.4271,-9.3377],[46.3152,-9.3264],[46.2761,-9.3393]]],[[[56.2471,-7.1926],[56.2725,-7.1536],[56.2874,-7.11],[56.2694,-7.1198],[56.2588,-7.1402],[56.2471,-7.1926]]],[[[46.4785,-9.7404],[46.4797,-9.7511],[46.4905,-9.7555],[46.5098,-9.72],[46.4785,-9.7404]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-12","iso":"SC-12","name":"Glacis"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4327,-4.5869],[55.4407,-4.587],[55.4469,-4.5742],[55.4639,-4.5714],[55.4549,-4.5622],[55.4337,-4.5625],[55.4327,-4.5869]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-13","iso":"SC-13","name":"Grand'Anse Praslin","local":"Grand'Anse"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.449,-4.6779],[55.4682,-4.7055],[55.478,-4.7064],[55.4952,-4.6778],[55.4827,-4.6623],[55.4775,-4.6651],[55.4798,-4.6721],[55.4592,-4.6576],[55.4469,-4.6664],[55.449,-4.6779]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-14","iso":"SC-14","name":"Grand'Anse Praslin"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.6828,-4.2944],[55.6772,-4.2964],[55.692,-4.3263],[55.7176,-4.3301],[55.7328,-4.3522],[55.7468,-4.3581],[55.768,-4.3503],[55.6828,-4.2944]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-15","iso":"SC-15","name":"La Digue","local":"La Digue and Inner Islands"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.2214,-4.4635],[55.228,-4.4875],[55.242,-4.504],[55.2603,-4.5001],[55.2692,-4.4802],[55.2599,-4.463],[55.2254,-4.4449],[55.2214,-4.4635]]],[[[55.8233,-4.3598],[55.8255,-4.372],[55.8415,-4.3828],[55.8571,-4.365],[55.8441,-4.3427],[55.8318,-4.3375],[55.8233,-4.3598]]],[[[55.9325,-4.5824],[55.9391,-4.5923],[55.9501,-4.591],[55.9444,-4.5799],[55.9325,-4.5824]]],[[[55.6519,-3.8012],[55.6659,-3.8118],[55.6597,-3.7911],[55.6519,-3.8012]]],[[[55.8668,-4.3233],[55.8846,-4.3367],[55.8735,-4.3185],[55.8668,-4.3233]]],[[[55.9177,-4.3404],[55.9226,-4.3497],[55.9248,-4.3371],[55.9177,-4.3404]]],[[[55.8664,-4.2887],[55.8738,-4.2962],[55.8698,-4.2835],[55.8664,-4.2887]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-16","iso":"SC-16","name":"La Rivière Anglaise","local":"English River"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4588,-4.6181],[55.4599,-4.5985],[55.4407,-4.6045],[55.4473,-4.6208],[55.4588,-4.6181]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-24","iso":"SC-24","name":"Les Mamelles"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.475,-4.6475],[55.4775,-4.6651],[55.4827,-4.6623],[55.4895,-4.6585],[55.475,-4.6475]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-17","iso":"SC-17","name":"Mont Buxton"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4385,-4.6151],[55.4473,-4.6208],[55.4407,-4.6045],[55.4385,-4.6151]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-18","iso":"SC-18","name":"Mont Fleuri"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4605,-4.6256],[55.4552,-4.6322],[55.4645,-4.6471],[55.4718,-4.6349],[55.4605,-4.6256]]],[[[55.4963,-4.6118],[55.5144,-4.6006],[55.4994,-4.5997],[55.4963,-4.6118]]],[[[55.4917,-4.6299],[55.5058,-4.6396],[55.5041,-4.6297],[55.4917,-4.6299]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-19","iso":"SC-19","name":"Plaisance"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4718,-4.6349],[55.4645,-4.6471],[55.4592,-4.6576],[55.4798,-4.6721],[55.4775,-4.6651],[55.475,-4.6475],[55.4757,-4.6399],[55.4718,-4.6349]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-20","iso":"SC-20","name":"Pointe La Rue"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.5136,-4.6662],[55.5063,-4.6774],[55.5286,-4.6802],[55.5136,-4.6662]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-21","iso":"SC-21","name":"Port Glaud"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.3805,-4.6272],[55.3777,-4.6378],[55.3656,-4.6427],[55.3975,-4.6498],[55.3944,-4.6579],[55.449,-4.6779],[55.4469,-4.6664],[55.4592,-4.6576],[55.4451,-4.6506],[55.435,-4.6304],[55.4315,-4.6238],[55.4087,-4.6414],[55.3805,-4.6272]]],[[[55.3964,-4.6697],[55.4054,-4.6799],[55.4048,-4.6717],[55.3964,-4.6697]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-25","iso":"SC-25","name":"Roche Caiman","local":"Roche Caïman"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4757,-4.6399],[55.475,-4.6475],[55.4895,-4.6585],[55.492,-4.6514],[55.4757,-4.6399]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-22","iso":"SC-22","name":"Saint Louis"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4315,-4.6238],[55.435,-4.6304],[55.4473,-4.6208],[55.4385,-4.6151],[55.4315,-4.6238]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"SC-23","iso":"SC-23","name":"Takamaka"},"geometry":{"type":"MultiPolygon","coordinates":[[[[55.4932,-4.7766],[55.5042,-4.7958],[55.5379,-4.8038],[55.5257,-4.7701],[55.5097,-4.7713],[55.5101,-4.7775],[55.4932,-4.7766]]]]}},
+{"type":"Feature","properties":{"type":"city","id":241131,"name":"Victoria","population":22881,"capital":true,"region":"SC-09"},"geometry":{"type":"Point","coordinates":[55.455,-4.62]}},
+{"type":"Feature","properties":{"type":"city","id":241395,"name":"Cascade","population":7263,"region":"SC-11"},"geometry":{"type":"Point","coordinates":[55.4995,-4.6692]}},
+{"type":"Feature","properties":{"type":"city","id":12718739,"name":"Perseverance","population":6209,"region":"SC-16"},"geometry":{"type":"Point","coordinates":[55.4643,-4.6044]}},
+{"type":"Feature","properties":{"type":"city","id":6691843,"name":"Baie Sainte Anne","population":5063,"region":"SC-07"},"geometry":{"type":"Point","coordinates":[55.7534,-4.32]}},
+{"type":"Feature","properties":{"type":"city","id":10793745,"name":"Baie Lazare","population":4795,"region":"SC-06"},"geometry":{"type":"Point","coordinates":[55.4754,-4.7497]}},
+{"type":"Feature","properties":{"type":"city","id":10792304,"name":"Anse aux Pins","population":4685,"region":"SC-01"},"geometry":{"type":"Point","coordinates":[55.522,-4.686]}},
+{"type":"Feature","properties":{"type":"city","id":11395546,"name":"Glacis","population":4496,"region":"SC-12"},"geometry":{"type":"Point","coordinates":[55.4368,-4.5758]}},
+{"type":"Feature","properties":{"type":"city","id":8629285,"name":"Grand'Anse","population":4344,"region":"SC-14"},"geometry":{"type":"Point","coordinates":[55.7221,-4.3311]}},
+{"type":"Feature","properties":{"type":"city","id":13527028,"name":"English River","population":4236,"region":"SC-16"},"geometry":{"type":"Point","coordinates":[55.4547,-4.6136]}},
+{"type":"Feature","properties":{"type":"city","id":241448,"name":"Anse Boileau","population":4183,"region":"SC-02"},"geometry":{"type":"Point","coordinates":[55.4833,-4.7167]}},
+{"type":"Feature","properties":{"type":"city","id":241423,"name":"Bel Ombre","population":4163,"region":"SC-10"},"geometry":{"type":"Point","coordinates":[55.4167,-4.6167]}},
+{"type":"Feature","properties":{"type":"city","id":241427,"name":"Beau Vallon","population":4142,"region":"SC-08"},"geometry":{"type":"Point","coordinates":[55.4301,-4.6209]}},
+{"type":"Feature","properties":{"type":"city","id":241257,"name":"Grand'Anse","population":4140,"region":"SC-13"},"geometry":{"type":"Point","coordinates":[55.4667,-4.6667]}},
+{"type":"Feature","properties":{"type":"city","id":241303,"name":"La Digue","population":3934,"region":"SC-15"},"geometry":{"type":"Point","coordinates":[55.8353,-4.3554]}},
+{"type":"Feature","properties":{"type":"city","id":11694896,"name":"Roche Caïman","population":3828,"region":"SC-19"},"geometry":{"type":"Point","coordinates":[55.4688,-4.6401]}},
+{"type":"Feature","properties":{"type":"city","id":241443,"name":"Anse Royale","population":3818,"region":"SC-05"},"geometry":{"type":"Point","coordinates":[55.5167,-4.7333]}},
+{"type":"Feature","properties":{"type":"city","id":10793687,"name":"Pointe La Rue","population":3750,"region":"SC-20"},"geometry":{"type":"Point","coordinates":[55.5131,-4.6732]}},
+{"type":"Feature","properties":{"type":"city","id":241214,"name":"Port Glaud","population":3243,"region":"SC-21"},"geometry":{"type":"Point","coordinates":[55.4184,-4.6626]}},
+{"type":"Feature","properties":{"type":"city","id":241150,"name":"Takamaka","population":2580,"region":"SC-06"},"geometry":{"type":"Point","coordinates":[55.5,-4.7667]}},
+{"type":"Feature","properties":{"type":"city","id":11103219,"name":"La Passe","region":"SC-15"},"geometry":{"type":"Point","coordinates":[55.8327,-4.3481]}}
+]}

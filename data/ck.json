@@ -1,0 +1,34 @@
+{
+ "type": "FeatureCollection",
+ "name": "Cook Islands",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"COK-4951","name":"Aitutaki"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-158.9556,-19.2453],[-158.9374,-19.2643],[-158.9189,-19.2641],[-158.9322,-19.2643],[-158.9457,-19.2421],[-158.9556,-19.2453]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"COK-4950","name":"Atiu"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-158.1352,-19.9765],[-158.1151,-20.0157],[-158.0818,-20.0128],[-158.0783,-19.9942],[-158.1203,-19.9728],[-158.1352,-19.9765]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"COK-4952","name":"Mangaia"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-157.9687,-21.9123],[-157.9425,-21.9372],[-157.8871,-21.9264],[-157.9103,-21.8917],[-157.9346,-21.8775],[-157.9551,-21.8888],[-157.9687,-21.9123]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"COK-4961","name":"Manihiki"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-160.99641,-10.37152],[-160.99433,-10.37469],[-160.98624,-10.38209],[-160.9381,-10.42278],[-160.97993,-10.38096],[-160.99641,-10.37152]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"COK-4955","name":"Mauke"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-157.3494,-20.1607],[-157.3286,-20.1791],[-157.3128,-20.1552],[-157.3386,-20.1374],[-157.349,-20.1433],[-157.3494,-20.1607]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"COK-4954","name":"Mitiaro"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-157.7421,-19.8046],[-157.7217,-19.8559],[-157.7082,-19.8412],[-157.708,-19.7672],[-157.7421,-19.8046]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"COK-4956","name":"Palmerston Island","local":"Palmerston"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-159.8023,-18.8658],[-159.7936,-18.8875],[-159.7829,-18.888],[-159.7792,-18.8529],[-159.7697,-18.8343],[-159.7614,-18.8454],[-159.762,-18.8373],[-159.7851,-18.8308],[-159.8023,-18.8658]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"COK-4962","name":"Penrhyn Atoll","local":"Penrhyn"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-158.0083,-8.9529],[-157.9786,-8.976],[-157.9407,-8.9807],[-158.0029,-8.9467],[-158.0083,-8.9529]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"COK-4959","name":"Pukapuka"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-165.8245,-10.8818],[-165.8187,-10.8915],[-165.8077,-10.8813],[-165.8245,-10.8818]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"COK-4960","name":"Rakahanga"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-161.088,-10.0351],[-161.0873,-10.0446],[-161.0701,-10.0274],[-161.088,-10.0351]]]]}},
+{"type":"Feature","properties":{"type":"region","id":"COK-4953","name":"Rarotonga"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-159.8463,-21.2338],[-159.8331,-21.2446],[-159.7933,-21.2416],[-159.7432,-21.2543],[-159.7364,-21.2167],[-159.7584,-21.1918],[-159.8234,-21.1891],[-159.8463,-21.2338]]]]}},
+{"type":"Feature","properties":{"type":"city","id":4035715,"name":"Avarua","population":13373,"capital":true,"region":"COK-4953"},"geometry":{"type":"Point","coordinates":[-159.7755,-21.2075]}},
+{"type":"Feature","properties":{"type":"city","id":4036498,"name":"Matavera","population":1018,"region":"COK-4953"},"geometry":{"type":"Point","coordinates":[-159.7333,-21.2244]}}
+]}

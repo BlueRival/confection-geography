@@ -1,0 +1,28 @@
+{
+ "type": "FeatureCollection",
+ "name": "Tuvalu",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "note": "These may not be the present regions: the source has 1, and GeoNames lists 8 at the first level.",
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"TUV+00?","name":"Tuvalu"},"geometry":{"type":"MultiPolygon","coordinates":[[[[179.1913,-8.5421],[179.2097,-8.53],[179.2175,-8.5206],[179.2155,-8.5113],[179.2072,-8.4985],[179.2064,-8.4741],[179.1994,-8.4606],[179.1981,-8.4978],[179.2041,-8.519],[179.1913,-8.5421]]],[[[178.6652,-7.454],[178.6828,-7.4915],[178.6914,-7.4986],[178.6941,-7.4938],[178.6911,-7.4754],[178.6652,-7.454]]],[[[178.3733,-8.069],[178.3805,-8.07],[178.3906,-8.0265],[178.3755,-8.0561],[178.3733,-8.069]]],[[[176.1253,-5.6791],[176.1484,-5.7067],[176.1404,-5.6872],[176.1299,-5.6775],[176.1253,-5.6791]]],[[[177.3372,-6.1082],[177.3441,-6.121],[177.3563,-6.1187],[177.3566,-6.1145],[177.3372,-6.1082]]],[[[179.8674,-9.3443],[179.877,-9.363],[179.8784,-9.3608],[179.8733,-9.3469],[179.8674,-9.3443]]],[[[179.8986,-9.3868],[179.9041,-9.4005],[179.9053,-9.4207],[179.9067,-9.3993],[179.8986,-9.3868]]],[[[176.3143,-6.3023],[176.3224,-6.2951],[176.3229,-6.2888],[176.3192,-6.2892],[176.3143,-6.3023]]]]}},
+{"type":"Feature","properties":{"type":"city","id":2110394,"name":"Funafuti","population":6320,"capital":true,"region":"TUV+00?"},"geometry":{"type":"Point","coordinates":[179.1942,-8.5243]}},
+{"type":"Feature","properties":{"type":"city","id":7602373,"name":"Savave Village","population":586,"region":"TUV+00?"},"geometry":{"type":"Point","coordinates":[178.3135,-8.0273]}},
+{"type":"Feature","properties":{"type":"city","id":7602271,"name":"Motufoua School","population":506,"region":"TUV+00?"},"geometry":{"type":"Point","coordinates":[178.6926,-7.49]}},
+{"type":"Feature","properties":{"type":"city","id":2110322,"name":"Tanrake Village","population":408,"region":"TUV+00?"},"geometry":{"type":"Point","coordinates":[177.1451,-7.2456]}},
+{"type":"Feature","properties":{"type":"city","id":2110302,"name":"Toga Village","population":258,"region":"TUV+00?"},"geometry":{"type":"Point","coordinates":[176.3147,-6.2876]}}
+]}

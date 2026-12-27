@@ -1,0 +1,28 @@
+{
+ "type": "FeatureCollection",
+ "name": "Jersey",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "note": "These may not be the present regions: the source has 1, and GeoNames lists 12 at the first level.",
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"JEY+00?","name":"Jersey"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-2.24201,49.24795],[-2.23323,49.2285],[-2.22647,49.206],[-2.23363,49.18452],[-2.22338,49.18472],[-2.20295,49.19042],[-2.2001,49.19196],[-2.18969,49.18911],[-2.17715,49.18016],[-2.16869,49.17829],[-2.16063,49.19074],[-2.15294,49.19994],[-2.14485,49.20563],[-2.13793,49.20563],[-2.1289,49.20307],[-2.12023,49.19916],[-2.097,49.18366],[-2.07999,49.1787],[-2.04922,49.17829],[-2.04003,49.17573],[-2.03116,49.17145],[-2.02453,49.17133],[-2.02196,49.18138],[-2.02204,49.19245],[-2.02099,49.20075],[-2.017,49.20722],[-2.00829,49.21247],[-2.01187,49.21528],[-2.01732,49.22138],[-2.02196,49.22549],[-2.02066,49.23526],[-2.06786,49.25068],[-2.08267,49.26024],[-2.09756,49.25967],[-2.10387,49.2582],[-2.11067,49.2534],[-2.12198,49.25829],[-2.14379,49.26187],[-2.15168,49.26703],[-2.16271,49.2604],[-2.17235,49.25625],[-2.18273,49.25406],[-2.19628,49.2534],[-2.2152,49.26024],[-2.22936,49.26301],[-2.24112,49.26024],[-2.24201,49.24795]]]]}},
+{"type":"Feature","properties":{"type":"city","id":3042091,"name":"Saint Helier","population":28000,"capital":true,"region":"JEY+00?"},"geometry":{"type":"Point","coordinates":[-2.1049,49.188]}},
+{"type":"Feature","properties":{"type":"city","id":6950957,"name":"St Lawrence","population":5561,"region":"JEY+00?"},"geometry":{"type":"Point","coordinates":[-2.1414,49.2158]}},
+{"type":"Feature","properties":{"type":"city","id":8199130,"name":"St Martin","population":3948,"region":"JEY+00?"},"geometry":{"type":"Point","coordinates":[-2.0513,49.2201]}},
+{"type":"Feature","properties":{"type":"city","id":6947753,"name":"Trinity","population":3355,"region":"JEY+00?"},"geometry":{"type":"Point","coordinates":[-2.0927,49.2341]}},
+{"type":"Feature","properties":{"type":"city","id":3042089,"name":"Saint John","population":3051,"region":"JEY+00?"},"geometry":{"type":"Point","coordinates":[-2.1386,49.2456]}}
+]}

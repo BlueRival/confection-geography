@@ -1,0 +1,29 @@
+{
+ "type": "FeatureCollection",
+ "name": "Guam",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "note": "These may not be the present regions: the source has 1, and GeoNames lists 19 at the first level.",
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"GUM+00?","name":"Guam"},"geometry":{"type":"MultiPolygon","coordinates":[[[[144.6242,13.43122],[144.63478,13.42353],[144.64047,13.41478],[144.64552,13.40449],[144.64747,13.39623],[144.64649,13.37848],[144.64308,13.36571],[144.63657,13.35541],[144.62631,13.34536],[144.63364,13.34211],[144.6395,13.33747],[144.6443,13.33161],[144.64747,13.3249],[144.65357,13.28701],[144.65675,13.28205],[144.67042,13.26484],[144.68068,13.24677],[144.69752,13.24103],[144.71803,13.24185],[144.73561,13.24917],[144.7601,13.28563],[144.76938,13.37914],[144.78346,13.42048],[144.80828,13.44579],[144.87184,13.48517],[144.90699,13.51667],[144.93767,13.56053],[144.95216,13.58686],[144.95192,13.59858],[144.93442,13.59984],[144.91432,13.60541],[144.89666,13.61799],[144.8864,13.6402],[144.88063,13.65412],[144.86671,13.65302],[144.85043,13.64374],[144.83863,13.63276],[144.8322,13.62067],[144.81121,13.55362],[144.80323,13.53913],[144.79412,13.52709],[144.78346,13.51667],[144.72877,13.48558],[144.71485,13.47346],[144.65447,13.43915],[144.64064,13.43781],[144.63648,13.4431],[144.62867,13.43879],[144.6242,13.43122]]]]}},
+{"type":"Feature","properties":{"type":"city","id":4043909,"name":"Dededo Village","population":44943,"region":"GUM+00?"},"geometry":{"type":"Point","coordinates":[144.8391,13.5178]}},
+{"type":"Feature","properties":{"type":"city","id":4038794,"name":"Yigo Village","population":20539,"region":"GUM+00?"},"geometry":{"type":"Point","coordinates":[144.8886,13.536]}},
+{"type":"Feature","properties":{"type":"city","id":4038659,"name":"Tamuning-Tumon-Harmon Village","population":19685,"region":"GUM+00?"},"geometry":{"type":"Point","coordinates":[144.7814,13.4877]}},
+{"type":"Feature","properties":{"type":"city","id":7268049,"name":"Mangilao Village","population":15191,"region":"GUM+00?"},"geometry":{"type":"Point","coordinates":[144.8011,13.4476]}},
+{"type":"Feature","properties":{"type":"city","id":4043656,"name":"Barrigada Village","population":8875,"region":"GUM+00?"},"geometry":{"type":"Point","coordinates":[144.799,13.4691]}},
+{"type":"Feature","properties":{"type":"city","id":4044012,"name":"Hagåtña","population":1051,"capital":true,"region":"GUM+00?"},"geometry":{"type":"Point","coordinates":[144.7489,13.4757]}}
+]}

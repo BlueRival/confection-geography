@@ -1,0 +1,26 @@
+{
+ "type": "FeatureCollection",
+ "name": "Tokelau",
+ "notice": [
+  "For reference only. Copy this file into your own project and serve it from there. Do not load it from the repository, or from a CDN that serves GitHub.",
+  "No warranty. Nobody guarantees that the borders, names, places or any other data are correct, complete or up to date."
+ ],
+ "sources": [
+  {
+   "name": "Natural Earth",
+   "url": "https://www.naturalearthdata.com",
+   "license": "Public domain"
+  },
+  {
+   "name": "GeoNames",
+   "url": "https://www.geonames.org",
+   "license": "CC BY 4.0"
+  }
+ ],
+ "note": "These may not be the present regions: the source has 1, and GeoNames lists 3 at the first level.",
+ "features": [
+{"type":"Feature","properties":{"type":"region","id":"NZL-5472","name":"Tokelau"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-171.2058,-9.33099],[-171.1997,-9.34433],[-171.18932,-9.35817],[-171.1883,-9.36175],[-171.18566,-9.36126],[-171.18733,-9.35174],[-171.19135,-9.34336],[-171.1977,-9.33636],[-171.2058,-9.33099]]],[[[-172.50255,-8.54323],[-172.49494,-8.55478],[-172.48607,-8.56536],[-172.48363,-8.58652],[-172.47936,-8.57448],[-172.48302,-8.56259],[-172.49169,-8.55185],[-172.50255,-8.54323]]]]}},
+{"type":"Feature","properties":{"type":"city","id":7522181,"name":"Nukunonu","population":531,"region":"NZL-5472"},"geometry":{"type":"Point","coordinates":[-171.848,-9.2005]}},
+{"type":"Feature","properties":{"type":"city","id":7522183,"name":"Atafu Village","population":524,"region":"NZL-5472"},"geometry":{"type":"Point","coordinates":[-172.5159,-8.5421]}},
+{"type":"Feature","properties":{"type":"city","id":4031110,"name":"Fale old settlement","population":120,"region":"NZL-5472"},"geometry":{"type":"Point","coordinates":[-171.2467,-9.3852]}}
+]}

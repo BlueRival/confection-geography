@@ -5,6 +5,7 @@ from collections import Counter
 from pathlib import Path
 
 import geometry as g
+import insets
 
 DATA = Path(__file__).resolve().parent.parent / 'data'
 KINDS = {'country', 'area', 'region', 'city'}
@@ -30,6 +31,7 @@ def faults_of(content: dict) -> list[str]:
     features = content['features']
     ids = Counter((f['properties']['type'], f['properties']['id']) for f in features)
     faults += [f'the id {one} is there {times} times' for one, times in ids.items() if times > 1]
+    faults += insets.faults_of(content.get('insets', []), features)
     known = {f['properties']['id'] for f in features if f['properties']['type'] in ('region', 'country')}
     for f in features:
         p = f['properties']

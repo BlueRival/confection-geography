@@ -18,6 +18,20 @@
   }
  ],
  "note": "These may not be the present regions: the source has 16, and GeoNames lists 12 at the first level.",
+ "insets": [
+  [
+   56.3,
+   -10.6,
+   56.8,
+   -10.1
+  ],
+  [
+   63.2,
+   -19.9,
+   63.7,
+   -19.5
+  ]
+ ],
  "features": [
 {"type":"Feature","properties":{"type":"region","id":"MU-AG","iso":"MU-AG","name":"Agaléga","kind":"Dependency"},"geometry":{"type":"MultiPolygon","coordinates":[[[[56.5242,-10.33],[56.5298,-10.353],[56.5693,-10.4065],[56.5686,-10.3864],[56.5357,-10.3239],[56.5242,-10.33]]]]}},
 {"type":"Feature","properties":{"type":"region","id":"MU-BR","iso":"MU-BR","name":"Beau Bassin-Rose Hill","kind":"City"},"geometry":{"type":"MultiPolygon","coordinates":[[[[57.457,-20.2561],[57.4948,-20.2485],[57.4831,-20.2192],[57.4597,-20.2191],[57.457,-20.2561]]]]}},

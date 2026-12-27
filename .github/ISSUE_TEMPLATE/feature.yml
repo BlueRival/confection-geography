@@ -1,0 +1,16 @@
+name: More data
+description: A place or a level of detail that is not here yet.
+type: Feature
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you need
+      description: The places, and what you want to show with them.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A source that has the data, and its license, if you know one.

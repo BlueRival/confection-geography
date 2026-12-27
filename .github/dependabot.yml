@@ -1,0 +1,11 @@
+# Weekly updates of the actions of every workflow. The tools use nothing outside Python itself.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ['*']
+        update-types: [minor, patch]

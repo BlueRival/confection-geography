@@ -61,7 +61,8 @@ A map can draw what lies in a box apart, and the rest larger. A box whose west i
 
 ## Licenses
 
-- The code in `tools/` and `sources/` has the [MIT license](LICENSE).
+- The code in `tools/` and `sources/` has the Apache License 2.0. If you need a different license, write to oss@bluerival.com and we will discuss
+  the details. The text is in [LICENSE](LICENSE), and the copyright in [NOTICE](NOTICE).
 - The data keeps the license of its sources, which `sources` in each file names. When you show a map, credit them. The sources are
   [Natural Earth](https://www.naturalearthdata.com) (public domain), [geoBoundaries](https://www.geoboundaries.org) (public domain, or a license that
   asks for a credit), the [United States Census Bureau](https://www.census.gov) (public domain) and [GeoNames](https://www.geonames.org) (CC BY 4.0).

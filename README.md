@@ -1,5 +1,9 @@
 # confection-geography
 
+[![Check](https://github.com/BlueRival/confection-geography/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/BlueRival/confection-geography/actions/workflows/check.yml)
+[![Quality Gate Status](https://sonarqube.us/api/project_badges/measure?project=BlueRival_confection-geography&metric=alert_status)](https://sonarqube.us/summary/new_code?id=BlueRival_confection-geography)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/BlueRival/confection-geography/badge)](https://scorecard.dev/viewer/?uri=github.com/BlueRival/confection-geography)
+
 > **For reference only. Do not load these files from this repository.**
 > Copy the files you need into your own project and serve them from there. Do not point an application at GitHub, or at a CDN that serves GitHub
 > repositories. Files here can change, move or disappear at any time.
